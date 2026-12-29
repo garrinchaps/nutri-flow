@@ -101,7 +101,7 @@ Criar uma tabela para cada conflito encontrado:
 |---|---|---|---|---|---|---|
 
 Verificar especialmente:
-- documentos 00–50 entre si;
+- documentos 00–52 entre si;
 - README, CLAUDE, AGENTS e DEVELOPMENT;
 - prompts 18, 27, 45 e 46;
 - requisitos versus Issues;
@@ -198,7 +198,7 @@ Para cada problema, indicar se impede:
 
 ## 9. Segurança, privacidade e regulação
 
-Avaliar docs/09, 33, 35 e 49, SECURITY.md e decisões de infraestrutura.
+Avaliar docs/09, 33, 35, 49 e 52, SECURITY.md e decisões de infraestrutura.
 
 Cobrir:
 - identidade e autorização server-side;
