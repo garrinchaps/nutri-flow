@@ -79,6 +79,15 @@ Uma plataforma integrada com duas experiências:
 | docs/25-TESTES-DE-ACEITE-E-PILOTO.md | Gates de qualidade e piloto |
 | docs/26-ROTEIRO-DE-ENTREVISTA-DO-NUTRICIONISTA.md | Entrevista com o nutricionista |
 | docs/27-PROMPT-MESTRE-CLAUDE-EXECUCAO-INTEGRAL.md | Prompt integral de execução |
+| docs/28-API-E-EVENTOS-DE-DOMINIO.md | Contratos e eventos |
+| docs/29-IA-AUTOMACAO-E-GOVERNANCA-ALGORITMICA.md | IA responsável |
+| docs/30-INTERNACIONALIZACAO-E-LOCALIZACAO.md | Preparação para outros países |
+| docs/31-REQUISITOS-NAO-FUNCIONAIS-E-SLOS.md | Desempenho e confiabilidade |
+| docs/32-RUNBOOK-DE-OPERACAO-E-INCIDENTES.md | Operação e incidentes |
+
+## Protótipo visual
+
+Arquivo Figma de referência com nove telas conceituais editáveis: [NutriFlow — Produto, UX e Telas](https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe). Os dados visíveis são fictícios e não representam cálculos clínicos reais.
 
 ## Estado atual
 
