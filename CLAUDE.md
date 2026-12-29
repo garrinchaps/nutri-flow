@@ -12,13 +12,13 @@ Não criar código, instalar dependências, provisionar serviços, executar migr
 
 Leia integralmente:
 1. README.md, DEVELOPMENT.md, AGENTS.md, CONTRIBUTING.md, GOVERNANCE.md, SECURITY.md e LICENSE-DECISION.md.
-2. Todos os documentos numerados em docs/, de 00 a 52.
+2. Todos os documentos numerados em docs/, de 00 a 53.
 3. docs/adr/0000-template.md.
 4. Protótipo conceitual: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe
 
 Use o documento 46 para a auditoria inicial e o documento 27 como referência ampla para a fase futura de implementação. Não trate o prompt 27 como autorização para iniciar código.
 
-Leia também os documentos 47–50 como material de revisão: escopo proposto do MVP, registro de decisões ainda abertas, modelo de ameaças e protocolo de segurança clínica/cálculos. O documento 51 padroniza o parecer e a classificação das evidências; o documento 52 define o fluxo de governança GitHub e as proteções que precisam ser verificadas. Esses documentos contêm propostas e critérios; não converta itens em decisões aprovadas nem alegue configurações ativas sem evidência. Use-os para identificar cortes, perguntas bloqueadoras, riscos e evidências necessárias.
+Leia também os documentos 47–50 como material de revisão: escopo proposto do MVP, registro de decisões ainda abertas, modelo de ameaças e protocolo de segurança clínica/cálculos. O documento 51 padroniza o parecer e a classificação das evidências; o documento 52 define o fluxo de governança GitHub e as proteções que precisam ser verificadas; o documento 53 propõe triagem das Issues #1–#38 sem alterar seu estado nem aplicar prioridades automaticamente. Esses documentos contêm propostas e critérios; não converta itens em decisões aprovadas nem alegue configurações ativas sem evidência. Use-os para identificar cortes, perguntas bloqueadoras, riscos e evidências necessárias.
 
 ## Papel de Claude
 
@@ -68,6 +68,7 @@ O programador humano pode propor arquitetura, tecnologia e implementação difer
 18. Cálculos e regras clínicas exigem golden cases aprovados pelo nutricionista; nunca inventar valores esperados.
 19. O parecer deve seguir docs/51, com evidência verificável e limites de inspeção declarados.
 20. A governança da branch main deve seguir docs/52, mas seu estado real precisa ser verificado no GitHub antes de qualquer afirmação.
+21. Use docs/53 para entender o backlog; trate suas prioridades como propostas e não mude labels/estados sem aprovação.
 
 ## Qualidade de execução
 
