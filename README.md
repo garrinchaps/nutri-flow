@@ -66,6 +66,10 @@ Uma plataforma integrada com duas experiências:
 | docs/12-RISCOS-E-DECISOES.md | Riscos e decisões pendentes |
 | docs/13-VALIDACAO-COM-USUARIOS.md | Testes com usuários |
 | docs/14-FONTES-E-REFERENCIAS.md | Referências públicas |
+| docs/15-ESPECIFICACAO-TELA-A-TELA.md | Especificação tela a tela |
+| docs/16-MODELO-DE-DOMINIO-E-INVARIANTES.md | Entidades e invariantes |
+| docs/17-OPERACAO-CUSTOS-E-LANCAMENTO.md | Operação, custos e lançamento |
+| docs/18-PROMPT-MESTRE-CLAUDE.md | Prompt mestre para Claude Code |
 
 ## Estado atual
 
