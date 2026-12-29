@@ -86,22 +86,32 @@ O Código veda uso de IA generativa para criar/manipular imagens, vídeos ou áu
 - não criar imagens que prometam resultados;
 - dados visuais de evolução devem vir de avaliações reais autorizadas e ter contexto.
 
-### Art. 45 — Telenutrição
-O Código reconhece o direito de atuação por Telenutrição desde que atendidas as normas que regulamentam a modalidade.
+### Art. 45 e art. 102, § 2º — Telenutrição
+O Código reconhece o direito de atuação por Telenutrição desde que atendidas as normas que regulamentam a modalidade. O art. 102 exige inscrição regular no CRN da jurisdição e o § 2º determina que a(o) nutricionista que realiza Telenutrição esteja inscrita(o) no sistema e-Nutricionista do CFN.
 
-**Requisito de produto:**
-- não presumir que app ou chat substitui consulta;
+**Requisito de produto, somente se o módulo de Telenutrição for habilitado:**
+- não presumir que app, portal ou chat assíncrono substitui consulta;
 - manter canais de atendimento e documentação de consulta separados de mensagens informais;
 - validar regras específicas de Telenutrição e eventuais normas complementares antes de habilitar teleatendimento;
-- suportar identificação do profissional, registro e privacidade quando o módulo for aprovado.
+- exibir identificação profissional correta e estabelecer um processo de verificação, sem inventar ou declarar inscrição que não tenha sido comprovada;
+- registrar que a habilitação do módulo depende da confirmação do registro no CRN e no e-Nutricionista, segundo procedimento aprovado pelo responsável do consultório.
 
 ## 3. LGPD e ANPD
 
 Dados referentes à saúde são dados pessoais sensíveis na LGPD. A hipótese legal deve ser determinada por finalidade e contexto; consentimento não deve ser usado como resposta automática para todo tratamento.
 
-A Resolução CD/ANPD nº 15, de 24/04/2024, estabelece regra de comunicação de incidente pelo controlador à ANPD e aos titulares, quando aplicável, em três dias úteis, ressalvado prazo de legislação específica, e exige registro/documentação. A aplicação concreta, inclusive regras para agentes de pequeno porte e exceções, deve ser verificada com orientação jurídica.
+A Resolução CD/ANPD nº 15, de 24/04/2024, determina comunicação à ANPD e aos titulares quando o incidente puder acarretar risco ou dano relevante. O art. 5º caracteriza esse risco quando houver impacto significativo sobre interesses e direitos fundamentais e, cumulativamente, pelo menos um critério listado no regulamento (como dados sensíveis, dados de crianças/adolescentes/idosos, dados financeiros, credenciais de autenticação, sigilo legal/profissional ou tratamento em larga escala). Para incidentes que atendam aos critérios, os arts. 6º e 9º estabelecem prazo de três dias úteis, contado do conhecimento pelo controlador de que o incidente afetou dados pessoais, ressalvado prazo específico em outra legislação. Portanto, nem toda falha técnica exige comunicação externa; todo incidente, porém, deve ser triado, registrado e tratado, e a decisão de comunicar deve seguir critérios vigentes e orientação jurídica.
 
 Fonte oficial: https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024
+
+### Art. 69, § 2º — divulgação pública de resultados
+O Código restringe a apresentação pública de resultados próprios ou de terceiros (por exemplo, imagens, composição corporal, dados laboratoriais, exames e gráficos) na divulgação de técnicas, métodos e protocolos, inclusive quando houver autorização. Essa regra deve ser interpretada no contexto de comunicação e divulgação profissional; não se deve confundir automaticamente a documentação privada do acompanhamento do próprio paciente com publicidade ao público.
+
+**Requisito de produto:**
+- manter relatórios clínicos privados separados de materiais públicos de marketing;
+- não criar função de publicar automaticamente resultados de pacientes, fotos de evolução ou gráficos identificáveis em redes sociais;
+- qualquer uso público de conteúdo derivado de atendimento exige revisão ética/jurídica específica e não pode ser presumido permitido por um checkbox genérico;
+- exemplos demonstrativos devem ser fictícios e claramente identificados.
 
 ## 4. Controles antes do primeiro paciente real
 
