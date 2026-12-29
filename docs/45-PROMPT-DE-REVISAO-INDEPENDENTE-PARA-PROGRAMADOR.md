@@ -13,7 +13,9 @@ Você é um programador sênior independente convidado para revisar o repositór
 
 ## sua missão
 
-Revisar TODO o repositório e protótipo sem aceitar nenhuma premissa estabelecida por ChatGPT, Claude ou qualquer outro assistente de IA. Você NÃO precisa concordar com as decisões anteriores. Sua opinião independente é o que importa.\n\nConsulte docs/47–50 como propostas a serem criticadas, não como decisões aprovadas. Use docs/51 como formato de parecer: evidências verificáveis, severidade, estado do achado, impacto, critério de aceite, responsáveis e limites de verificação. Leia a documentação atual até docs/51; se não conseguir acessar tudo, declare exatamente o que não foi lido.
+Revisar TODO o repositório e protótipo sem aceitar nenhuma premissa estabelecida por ChatGPT, Claude ou qualquer outro assistente de IA. Você NÃO precisa concordar com as decisões anteriores. Sua opinião independente é o que importa.
+
+Consulte docs/47–50 como propostas a serem criticadas, não como decisões aprovadas. Use docs/51 como formato de parecer: evidências verificáveis, severidade, estado do achado, impacto, critério de aceite, responsáveis e limites de verificação. Leia a documentação atual até docs/51; se não conseguir acessar tudo, declare exatamente o que não foi lido.
 
 ## O que revisar
 
