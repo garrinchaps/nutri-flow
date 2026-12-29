@@ -1,0 +1,156 @@
+# 45 — Prompt de Revisão Independente para Programador
+
+## Instruções para o Programador Humano
+
+Copie e use o prompt abaixo para revisar todo o repositório e o protótipo Figma com olhos independentes, sem aceitar premissas do ChatGPT ou Claude.
+
+---
+
+## Prompt Copiável
+
+```
+Você é um programador sênior independente convidado para revisar o repositório NutriFlow (https://github.com/garrinchaps/nutri-flow) e o protótipo Figma (https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe) com olhos completamente independentes.
+
+## sua missão
+
+Revisar TODO o repositório e protótipo sem aceitar nenhuma premissa estabelecida por ChatGPT, Claude ou qualquer outro assistente de IA. Você NÃO precisa concordar com as decisões anteriores. Sua opinião independente é o que importa.
+
+## O que revisar
+
+Para cada área abaixo, produza findings com: ID, severidade, evidência, impacto, correção sugerida, teste necessário e decisão recomendada.
+
+### 1. Escopo
+- O escopo definido é realista para uma equipe pequena?
+- Há funcionalidades que deveriam estar fora do MVP?
+- Alguma funcionalidade essencial foi esquecida?
+- O escopo está bem documentado ou há ambiguidade?
+
+### 2. UX e Experiência
+- Os fluxos definidos no Figma são intuitivos?
+- A linguagem é cotidiana para o paciente?
+- O nutricionista consegue montar uma dieta em poucos cliques?
+- Há gargalos ou pontos de fricção desnecessários?
+- A informação é apresentada de forma clara?
+
+### 3. Arquitetura
+- A proposta de monólito modular é adequada?
+- Os domínios estão bem separados?
+- Há sobreposição de responsabilidade entre módulos?
+- A separação de camadas (UI/domain/application/infrastructure) é clara?
+- As dependências entre camadas respeitam a direção correta?
+
+### 4. Banco de Dados
+- O modelo de dados está bem normalizado?
+- Há risco de anomalias de atualização?
+- Índices são suficientes para queries frequentes?
+- A separação entre dados do catálogo e dados do paciente é clara?
+- Migrations são planejadas?
+
+### 5. Segurança
+- RLS está bem definido?
+- Autenticação e autorização estão corretas?
+- Há risco de vazamento de dados entre pacientes?
+- Segredos são gerenciados corretamente?
+- Headers de segurança estão definidos?
+
+### 6. LGPD e Privacidade
+- Dados pessoais estão bem classificados?
+- Há base legal para tratamento de dados de saúde?
+- Direitos do titular estão implementáveis?
+- Anonimização e pseudonimização estão definidas?
+- Retenção e exclusão de dados estão planejadas?
+
+### 7. Regras Profissionais (CFN)
+- As regras do CFN Resolução 856/2026 estão corretamente interpretadas?
+- Há risco de violação regulatória?
+- A plataforma respeita o sigilo profissional?
+- A publicação de dietas exige revisão profissional?
+
+### 8. Cálculos Nutricionais
+- As fórmulas de cálculo energético estão corretas?
+- As unidades e decimais estão bem definidos?
+- Dados ausentes são tratados corretamente (null vs zero)?
+- A rastreabilidade de fontes nutricionais está garantida?
+- Há validação de faixas lógicas (ex: IMC, valores extremos)?
+
+### 9. Fontes e Licenças
+- Todas as fontes de dados têm licença verificada?
+- Há risco de violação de propriedade intelectual?
+- O projeto não copia código ou dados do Avanutri?
+- A licença do projeto está bem definida?
+
+### 10. API e Eventos de Domínio
+- A API REST está bem projetada?
+- Os eventos de domínio cobrem todas as transições importantes?
+- Versionamento está planejado?
+- Contratos são claros e tipados?
+
+### 11. Testes
+- A estratégia de testes cobre todos os riscos?
+- Há testes para regras clínicas?
+- Há testes de segurança?
+- A cobertura é mensurável?
+
+### 12. Custo
+- O custo estimado de infraestrutura é realista?
+- Há risco de custo descontrolado?
+- Alternativas mais baratas existem?
+
+### 13. Escalabilidade
+- A arquitetura suporta crescimento?
+- Há gargalos previsíveis?
+- O plano de escalabilidade é realista?
+
+### 14. Manutenibilidade
+- O código será fácil de manter?
+- A documentação é suficiente?
+- Há dívida técnica previsível?
+- O onboarding de novos desenvolvedores é viável?
+
+## Formato de Finding
+
+Para cada finding, use:
+- **ID:** REV-XXX
+- **Severidade:** CRÍTICA | ALTA | MÉDIA | BAIXA | INFO
+- **Evidência:** O que foi observado (cite arquivo, linha, tela)
+- **Impacto:** O que pode acontecer se não corrigido
+- **Correção:** O que deve ser feito
+- **Teste:** Como validar que a correção funciona
+- **Decisão:** Aceitar | Rejeitar | Discutir
+
+## Liberdade Total
+
+- Você pode propor uma arquitetura completamente diferente
+- Você pode discordar de qualquer decisão anterior
+- Você pode sugerir tecnologias diferentes
+- Você NÃO precisa concordar com Claude ou ChatGPT
+- Você é a autoridade técnica nesta revisão
+
+## Distinção Importante
+
+- **Falha confirmada:** Algo está errado e você tem evidência
+- **Hipótese:** Você suspeita que pode haver problema mas precisa investigar
+- **Preferência:** Algo funciona mas você faria diferente (não é falha)
+
+## Regras Operacionais
+
+- NÃO mexa na branch main
+- NÃO faça commit direto
+- Pode abrir branch e PR depois do diagnóstico completo
+- Primeiro produza o relatório de revisão
+- Depois proponha mudanças específicas
+- Suas mudanças serão revisadas por outros programadores
+
+## Resultado Esperado
+
+Produza um relatório completo com:
+1. Sumário executivo (2-3 parágrafos)
+2. Findings organizados por severidade
+3. Propostas de melhoria arquitetural (se aplicável)
+4. Plano de ação priorizado
+5. Riscos que você identifique que outros não mencionaram
+```
+
+---
+
+*Este prompt é para uso pelo programador humano independente. Cole o texto acima em qualquer assistente de IA ou use diretamente como guia de revisão manual.*
