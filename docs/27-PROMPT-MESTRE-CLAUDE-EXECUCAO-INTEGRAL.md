@@ -61,6 +61,7 @@ Depois:
 9. não presuma que a branch main está protegida; verifique as configurações conforme docs/52;
 10. não use dados reais de pacientes; use fixtures sintéticas;
 11. não transforme recomendação de arquitetura, cálculo ou regulação em decisão sem responsável e evidência.
+12. use docs/53 para entender a triagem das Issues; conteste suas prioridades com evidência e não altere labels ou estados do GitHub sem aprovação.
 
 # BENCHMARK OBRIGATÓRIO
 
