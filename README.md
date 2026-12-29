@@ -41,7 +41,7 @@ O objetivo não é copiar o Avanutri nem qualquer concorrente. O benchmark é fu
 - **Governança:** [GOVERNANCE.md](GOVERNANCE.md)
 - **Segurança:** [SECURITY.md](SECURITY.md)
 - **Decisão de licença:** [LICENSE-DECISION.md](LICENSE-DECISION.md)
-- **Documentação numerada (00–53):** [docs/](docs/)
+- **Documentação numerada (00–54):** [docs/](docs/)
 - **Template ADR:** [docs/adr/0000-template.md](docs/adr/0000-template.md)
 - **Issues e backlog:** [GitHub Issues](https://github.com/garrinchaps/nutri-flow/issues)
 - **Protótipo conceitual:** [Figma — NutriFlow](https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe)
@@ -71,6 +71,7 @@ O objetivo não é copiar o Avanutri nem qualquer concorrente. O benchmark é fu
 | [51 — Parecer de auditoria](docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md) | Formato padronizado dos pareceres Claude/humano |
 | [52 — Governança GitHub](docs/52-GOVERNANCA-GITHUB-PROTECAO-E-COLABORACAO.md) | Proteção da main, colaboração, CI e releases |
 | [53 — Triagem do backlog](docs/53-TRIAGEM-DO-BACKLOG-E-ALINHAMENTO-MVP.md) | Mapeamento proposto das Issues para o MVP |
+| [54 — Licenças e fontes alimentares](docs/54-MATRIZ-DE-LICENCAS-E-FONTES-ALIMENTARES.md) | Condições de uso das bases de composição alimentar |
 
 ## Colaboração
 
