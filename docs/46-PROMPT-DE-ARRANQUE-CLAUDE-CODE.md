@@ -72,6 +72,7 @@ Leia integralmente, nesta ordem:
 - docs/48-REGISTRO-DE-DECISOES-ABERTAS.md
 - docs/49-MODELO-DE-AMEACAS-E-CASOS-DE-ABUSO.md
 - docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md
+- docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md
 
 ### Documentos de Governance
 - README.md
@@ -97,6 +98,8 @@ Analise o protótipo em: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe
 - Identificar inconsistências entre documentos
 
 ## Passo 3: Produzir Análise
+
+Use o formato do documento 51 como estrutura obrigatória do parecer. Entregue veredito executivo, achados com IDs, evidências, severidade, estado de verificação, contradições, decisões pendentes, cortes do MVP, riscos, fatias e primeiro PR proposto. Declare explicitamente o que não conseguiu verificar. Não repita a documentação: avalie e conteste suas premissas.
 
 ### 3.1 Inventário
 Liste tudo que existe no repositório:
