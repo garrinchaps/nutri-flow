@@ -70,6 +70,7 @@ O objetivo não é copiar o Avanutri nem qualquer concorrente. O benchmark é fu
 | [50 — Segurança clínica](docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md) | Falhas de cálculo, golden cases e gates clínicos |
 | [51 — Parecer de auditoria](docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md) | Formato padronizado dos pareceres Claude/humano |
 | [52 — Governança GitHub](docs/52-GOVERNANCA-GITHUB-PROTECAO-E-COLABORACAO.md) | Proteção da main, colaboração, CI e releases |
+| [53 — Triagem do backlog](docs/53-TRIAGEM-DO-BACKLOG-E-ALINHAMENTO-MVP.md) | Mapeamento proposto das Issues para o MVP |
 
 ## Colaboração
 
