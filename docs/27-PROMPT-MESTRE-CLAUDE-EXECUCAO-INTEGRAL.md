@@ -30,7 +30,7 @@ O objetivo de longo prazo é tornar a experiência de montagem e acompanhamento 
 
 # FASE ZERO — LEIA ANTES DE QUALQUER CÓDIGO
 
-Leia README.md, CLAUDE.md, AGENTS.md, DEVELOPMENT.md, CONTRIBUTING.md, SECURITY.md, GOVERNANCE.md, LICENSE-DECISION.md e todos os documentos numerados docs/00 a docs/52. Leia especialmente os documentos 47–52 para escopo do MVP, decisões abertas, ameaças, segurança clínica, formato de parecer e governança GitHub. Releia o resultado da auditoria 46, os pareceres independentes e os ADRs aprovados. Trate os documentos 47–52 como propostas e protocolos, não como decisões aprovadas automaticamente. Leia especialmente:
+Leia README.md, CLAUDE.md, AGENTS.md, DEVELOPMENT.md, CONTRIBUTING.md, SECURITY.md, GOVERNANCE.md, LICENSE-DECISION.md e todos os documentos numerados docs/00 a docs/53. Leia especialmente os documentos 47–53 para escopo do MVP, decisões abertas, ameaças, segurança clínica, formato de parecer, governança GitHub e triagem do backlog. Releia o resultado da auditoria 46, os pareceres independentes e os ADRs aprovados. Trate os documentos 47–52 como propostas e protocolos, não como decisões aprovadas automaticamente. Leia especialmente:
 - visão;
 - benchmark;
 - jornadas;
