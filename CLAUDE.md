@@ -24,7 +24,7 @@ Ajudar a transformar a especificação em um produto de gestão nutricional e ac
 
 ## Protótipo de referência
 
-Figma: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe. O arquivo contém nove telas conceituais; conferir nomenclatura, fluxos e dados demonstrativos antes de implementação.
+Figma: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe. O arquivo contém treze telas conceituais; conferir nomenclatura, fluxos e dados demonstrativos antes de implementação.
 
 ## Documentação adicional obrigatória
 
