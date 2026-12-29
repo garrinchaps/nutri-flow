@@ -19,6 +19,8 @@ Data de referência inicial: 29/12/2026. Conferir novamente antes de decisão cl
 
 Cada fonte tem licença, atualização, qualidade e escopo próprios. Inclusão depende de auditoria.
 
+**Matriz de uso e licenças consultada em 29/12/2026:** ver docs/54. A orientação oficial do NEPA/UNICAMP para TACO permite uso em aplicativos/plataformas/cálculos com atribuição; a TBCA exige contato dos coordenadores para fins comerciais e declara restrições de reprodução/comercialização/alteração; o USDA FDC informa CC0 1.0 para seus dados; e Open Food Facts distingue ODbL para a base, DBCL para conteúdos individuais e CC BY-SA para imagens. Não interpretar acesso público ou citação da fonte como permissão geral de cópia/redistribuição.
+
 ## Privacidade e legislação
 
 - LGPD compilada: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
