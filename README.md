@@ -92,7 +92,7 @@ Uma plataforma integrada com duas experiências:
 
 ## Protótipo visual
 
-Arquivo Figma de referência com nove telas conceituais editáveis: [NutriFlow — Produto, UX e Telas](https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe). Os dados visíveis são fictícios e não representam cálculos clínicos reais.
+Arquivo Figma de referência com treze telas conceituais editáveis: [NutriFlow — Produto, UX e Telas](https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe). Os dados visíveis são fictícios e não representam cálculos clínicos reais.
 
 ## Estado atual
 
