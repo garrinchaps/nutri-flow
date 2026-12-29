@@ -195,6 +195,6 @@ Uma funcionalidade não entra apenas porque é tecnicamente interessante, aparec
 
 ## 10. Relação com outros documentos
 
-Complementa docs/03, 05, 11, 13, 15, 17, 23, 25, 27 e 37. Não substitui os requisitos detalhados nem autoriza implementação.
+Complementa docs/03, 05, 11, 13, 15, 17, 23, 25, 27, 37 e 53. A triagem das Issues em docs/53 deve ser confrontada com este escopo; não substitui os requisitos detalhados nem autoriza implementação.
 
 **Regra final:** preservar a visão de produto, mas entregar primeiro o menor fluxo completo que seja seguro, útil e validável.
