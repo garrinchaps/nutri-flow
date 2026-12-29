@@ -21,7 +21,7 @@ Cada Issue pode conter uma parte obrigatória e outra adiável. Dividir o trabal
 |---|---|---|---|
 | #1 | Discovery com nutricionista | P0 | Executar observação do fluxo real e validar frequência, exceções e tarefas essenciais antes de fechar o escopo. |
 | #2 | Protótipo do montador | P0 | Priorizar a jornada de busca, porção, refeição, resumo, rascunho, revisão e publicação. |
-| #3 | Fontes, licenças e qualidade | P0 | Bloqueia uso de cada fonte e ingestão correspondente. Aprovar fonte por fonte, sem assumir licença. |
+| #3 | Fontes, licenças e qualidade | P0 | Bloqueia uso de cada fonte e ingestão correspondente. Aplicar docs/54: TACO com atribuição; TBCA bloqueada para replicação/comercial até esclarecimento escrito; FDC sob CC0 com controles de API; OFF sujeita a ODbL/DBCL e revisão de imagens. |
 | #4 | Pipeline alimentar auditável | P1 | Implementar somente após #3 e #34; staging, proveniência, validação, revisão e rollback. |
 | #5 | Cálculos do montador | P0 | Bloqueia cálculo e publicação nutricional. Exigir golden cases, unidade, null e revisão clínica. |
 | #6 | Threat model, isolamento e LGPD | P0 | Gate obrigatório antes de dados reais; alinhar com docs/49 e docs/48. |
@@ -52,7 +52,7 @@ Cada Issue pode conter uma parte obrigatória e outra adiável. Dividir o trabal
 | #31 | Contratos de integração e portabilidade | P2 parcial | Desenhar desde cedo saída/exportação e limites de integração; implementar conectores externos só com demanda e contrato. |
 | #32 | Expansão SaaS | FUTURO | Não construir billing, organizações ou hierarquias complexas no MVP. Evitar decisões que impeçam isolamento futuro. |
 | #33 | Especificação de barcode/OCR | FUTURO | Registrar requisitos e riscos; captura automatizada não entra no MVP. |
-| #34 | Aprovar modelo de dados alimentar | P0 | Aprovar domínio, nutrientes, unidades, fonte e qualidade antes da implementação do dicionário #29/#4. |
+| #34 | Aprovar modelo de dados alimentar | P0 | Aprovar domínio, nutrientes, unidades, fonte e qualidade antes da implementação do dicionário #29/#4, observando direitos/limites de docs/54. |
 | #35 | Governança de fórmulas e equações | P0 para fórmulas usadas | Fonte, população, unidade, versão, precisão, tolerância, golden case e aprovação antes de liberar cada fórmula. |
 | #36 | Interoperabilidade e exportação | P2 parcial | Portabilidade e exportação do próprio dado precisam ser planejadas; integrações amplas ficam depois. |
 | #37 | Multi-tenant futuro | FUTURO | Não implementar tenant/billing; definir isolamento e não confiar em tenant_id fornecido pelo cliente. |
@@ -147,5 +147,7 @@ Essas questões permanecem no registro docs/48.
 ## 8. Regra contra implementação prematura
 
 Nenhuma Issue P1 autoriza implementação automaticamente. Antes de entrar em código, ela precisa atender à Definition of Ready de docs/37, ter responsável, dependências, critérios, teste e revisões necessárias. P0 precisa ser resolvido no gate indicado; P2/FUTURO não entra no MVP apenas porque já existe uma Issue aberta.
+
+**Referência complementar:** os critérios preliminares de licença para as fontes alimentares estão em docs/54; a equipe deve confirmar a permissão concreta antes de qualquer ingestão.
 
 **Regra final:** o backlog é um inventário de possibilidades e obrigações. O MVP é o conjunto menor de trabalho comprovadamente necessário para entregar o fluxo seguro do consultório.
