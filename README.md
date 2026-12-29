@@ -89,12 +89,12 @@ O repositório está público, mas uma licença de código ainda não foi escolh
 
 ## Próxima etapa
 
-1. Claude realiza a análise do documento 46, sem alterar arquivos.
-2. O programador humano realiza a revisão independente do documento 45.
-3. As análises são comparadas e divergências são registradas.
-4. O nutricionista valida fluxos e regras clínicas.
-5. A equipe aprova stack, arquitetura, orçamento e primeiro PR.
-6. A implementação começa por fatias verticais testáveis, em branches e Pull Requests.
+1. Revisar o [PR #39](https://github.com/garrinchaps/nutri-flow/pull/39), que contém o pacote atualizado de documentos 47–52. Ele está em rascunho e ainda não foi mesclado.
+2. Para a auditoria, usar a [branch de preparação](https://github.com/garrinchaps/nutri-flow/tree/docs/pre-claude-review-pack-20261229), não assumir que a main já contém os novos documentos.
+3. Claude executa o [prompt 46 nesta branch](https://github.com/garrinchaps/nutri-flow/blob/docs/pre-claude-review-pack-20261229/docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md), sem alterar arquivos.
+4. O programador humano executa o [prompt 45 nesta branch](https://github.com/garrinchaps/nutri-flow/blob/docs/pre-claude-review-pack-20261229/docs/45-PROMPT-DE-REVISAO-INDEPENDENTE-PARA-PROGRAMADOR.md).
+5. As análises são comparadas; o nutricionista valida os fluxos e as regras clínicas.
+6. Só então a equipe decide stack, arquitetura, orçamento, primeiro PR e início da implementação.
 
 ## Aviso
 
