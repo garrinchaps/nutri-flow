@@ -22,6 +22,10 @@ Ajudar a transformar a especificação em um produto de gestão nutricional e ac
 12. docs/12-RISCOS-E-DECISOES.md
 13. docs/13-VALIDACAO-COM-USUARIOS.md
 
+## Protótipo de referência
+
+Figma: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe. O arquivo contém nove telas conceituais; conferir nomenclatura, fluxos e dados demonstrativos antes de implementação.
+
 ## Regras de produto
 
 - Público inicial: um nutricionista autônomo e seus pacientes.
