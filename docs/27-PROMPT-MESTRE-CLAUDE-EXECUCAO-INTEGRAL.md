@@ -30,7 +30,7 @@ O objetivo de longo prazo é tornar a experiência de montagem e acompanhamento 
 
 # FASE ZERO — LEIA ANTES DE QUALQUER CÓDIGO
 
-Leia README.md, CLAUDE.md, CONTRIBUTING.md, SECURITY.md, GOVERNANCE.md, LICENSE-DECISION.md e todos os docs/00 a docs/27. Leia especialmente:
+Leia README.md, CLAUDE.md, AGENTS.md, DEVELOPMENT.md, CONTRIBUTING.md, SECURITY.md, GOVERNANCE.md, LICENSE-DECISION.md e todos os documentos numerados docs/00 a docs/52. Leia especialmente os documentos 47–52 para escopo do MVP, decisões abertas, ameaças, segurança clínica, formato de parecer e governança GitHub. Releia o resultado da auditoria 46, os pareceres independentes e os ADRs aprovados. Trate os documentos 47–52 como propostas e protocolos, não como decisões aprovadas automaticamente. Leia especialmente:
 - visão;
 - benchmark;
 - jornadas;
@@ -57,7 +57,10 @@ Depois:
 5. apresente conflitos e lacunas;
 6. proponha slices verticais;
 7. estime custos, riscos e esforço com incertezas;
-8. não codifique sem autorização do gate de implementação.
+8. não codifique sem autorização do gate de implementação;
+9. não presuma que a branch main está protegida; verifique as configurações conforme docs/52;
+10. não use dados reais de pacientes; use fixtures sintéticas;
+11. não transforme recomendação de arquitetura, cálculo ou regulação em decisão sem responsável e evidência.
 
 # BENCHMARK OBRIGATÓRIO
 
