@@ -77,6 +77,7 @@ Leia integralmente, nesta ordem:
 - docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md
 - docs/52-GOVERNANCA-GITHUB-PROTECAO-E-COLABORACAO.md
 - docs/53-TRIAGEM-DO-BACKLOG-E-ALINHAMENTO-MVP.md
+- docs/54-MATRIZ-DE-LICENCAS-E-FONTES-ALIMENTARES.md
 
 ### Documentos de Governance
 - README.md
@@ -150,6 +151,9 @@ Avalie docs/49 contra a arquitetura observada. Identifique ameaças ausentes, co
 
 ### 3.8 Segurança clínica e cálculo
 Avalie docs/50 e docs/22, 38 e 39 em conjunto. Identifique falhas de unidade, base, preparo, rendimento, valores ausentes, arredondamento, versão de fonte, snapshot e substituição. Diga quais golden cases precisam ser criados/aprovados pelo nutricionista e quais dados/decisões ainda impedem um piloto.
+
+### 3.11 Licenças e fontes alimentares
+Avalie docs/54 contra docs/03, 06, 14, 38 e 48. Verifique cada afirmação nas páginas oficiais atuais e diferencie acesso online, API, cache, cópia local, uso em cálculo, exibição ao paciente, incorporação comercial e redistribuição. Confirme especialmente as condições da TACO/NEPA, TBCA, USDA FoodData Central e Open Food Facts. Não dê parecer jurídico nem marque licença como aprovada; indique que operações estão bloqueadas até autorização escrita ou análise competente. Não inicie ingestão nem altere dados.
 
 ### 3.10 Triagem do backlog
 Use docs/53 para avaliar o alinhamento entre o backlog atual e o MVP. Inspecione as Issues abertas #1–#38 e compare os corpos, critérios de aceite, dependências e histórico com a triagem proposta. Identifique itens duplicados, parcialmente sobrepostos, dependências e prioridades que você alteraria, justificando por evidência. Não altere Issues, labels, milestones ou estados durante a auditoria.
