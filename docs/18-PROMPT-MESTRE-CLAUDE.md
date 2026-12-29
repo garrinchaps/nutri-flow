@@ -1,6 +1,6 @@
 # 18 — Prompt mestre para Claude Code
 
-Copie este prompt quando a documentação tiver sido revisada com o nutricionista e houver autorização explícita para iniciar a implementação. Não usar para começar a programar antes do gate de descoberta.
+**Prompt resumido/de referência.** Use somente depois da auditoria do documento 46, da revisão independente do programador, da validação clínica e da autorização explícita para implementar. O documento 27 é o prompt integral mais completo e deve ser preferido para a execução. Em caso de diferença, prevalecem CLAUDE.md, AGENTS.md, os documentos atuais 00–52 e as decisões aprovadas em ADR. Não usar este prompt para começar a programar antes do gate de descoberta.
 
 ---
 
