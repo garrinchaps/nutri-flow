@@ -9,7 +9,8 @@ Na preparação deste documento, o estado conhecido é:
 
 - Repositório público: garrinchaps/nutri-flow.
 - Branch padrão: main.
-- O repositório já possui templates de Pull Request e Issues.
+- O repositório possui template de Pull Request e templates de Issue para bugs e funcionalidades; nesta branch, eles foram reforçados com estados de teste, escopo do MVP, segurança, privacidade e revisão clínica.
+- O diretório .github não apresentou workflows de CI na listagem verificada; confirmar novamente antes de exigir status checks.
 - O programador amigo ainda não foi confirmado como colaborador com permissão de escrita.
 - O acesso público permite leitura e fork; não significa permissão para enviar branches diretamente ao repositório original.
 - A proteção efetiva da branch main **não foi verificada**. A consulta automatizada da configuração de proteção não foi autorizada pela integração disponível; portanto, não declarar a branch protegida nem desprotegida.
@@ -38,6 +39,8 @@ Revalidar todos esses itens antes de mudar configurações. Este documento é um
 Quando a equipe e os workflows estiverem prontos, configurar uma regra de proteção ou ruleset aplicável à branch main.
 
 ### Requisitos recomendados
+
+A documentação oficial do GitHub consultada em 29/12/2026 indica que regras de proteção de branch estão disponíveis para repositórios públicos no GitHub Free. A disponibilidade de opções específicas pode variar; conferir a documentação atual antes de configurar.
 
 - Exigir Pull Request para integrar mudanças.
 - Exigir ao menos uma aprovação de uma pessoa diferente do autor para mudanças comuns.
