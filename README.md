@@ -70,6 +70,15 @@ Uma plataforma integrada com duas experiências:
 | docs/16-MODELO-DE-DOMINIO-E-INVARIANTES.md | Entidades e invariantes |
 | docs/17-OPERACAO-CUSTOS-E-LANCAMENTO.md | Operação, custos e lançamento |
 | docs/18-PROMPT-MESTRE-CLAUDE.md | Prompt mestre para Claude Code |
+| docs/19-RELATORIOS-PDF-EMAIL-E-COMPARTILHAMENTO.md | App, e-mail, PDF e relatórios |
+| docs/20-RECEITAS-E-LISTA-DE-COMPRAS.md | Receitas e compras |
+| docs/21-MEDIDAS-UNIDADES-E-CONTROLES-DE-PORCAO.md | Medidas, porções e conversões |
+| docs/22-ANALISE-NUTRICIONAL-E-REGRAS-DE-CALCULO.md | Cálculos e análise |
+| docs/23-APP-DO-PACIENTE-PAGINA-A-PAGINA.md | Portal do paciente |
+| docs/24-BENCHMARK-DE-REFERENCIA-FUNCIONAL.md | Benchmark internacional e brasileiro |
+| docs/25-TESTES-DE-ACEITE-E-PILOTO.md | Gates de qualidade e piloto |
+| docs/26-ROTEIRO-DE-ENTREVISTA-DO-NUTRICIONISTA.md | Entrevista com o nutricionista |
+| docs/27-PROMPT-MESTRE-CLAUDE-EXECUCAO-INTEGRAL.md | Prompt integral de execução |
 
 ## Estado atual
 
