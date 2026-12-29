@@ -1,7 +1,7 @@
 # 47 — Escopo proposto do MVP e fatias verticais
 
 **Status:** proposta para revisão; não é decisão aprovada.
-**Objetivo:** impedir que a primeira versão tente entregar todos os módulos descritos nos documentos 00–46 antes de provar o fluxo central do consultório.
+**Objetivo:** impedir que a primeira versão tente entregar todos os módulos descritos nos documentos 00–54 antes de provar o fluxo central do consultório.
 
 ## 1. Princípio de escopo
 
@@ -195,6 +195,6 @@ Uma funcionalidade não entra apenas porque é tecnicamente interessante, aparec
 
 ## 10. Relação com outros documentos
 
-Complementa docs/03, 05, 11, 13, 15, 17, 23, 25, 27, 37 e 53. A triagem das Issues em docs/53 deve ser confrontada com este escopo; não substitui os requisitos detalhados nem autoriza implementação.
+Complementa docs/03, 05, 06, 11, 13, 14, 15, 17, 23, 25, 27, 37, 53 e 54. A triagem das Issues em docs/53 deve ser confrontada com este escopo; não substitui os requisitos detalhados nem autoriza implementação.
 
 **Regra final:** preservar a visão de produto, mas entregar primeiro o menor fluxo completo que seja seguro, útil e validável.
