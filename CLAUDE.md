@@ -26,6 +26,10 @@ Ajudar a transformar a especificação em um produto de gestão nutricional e ac
 
 Figma: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe. O arquivo contém nove telas conceituais; conferir nomenclatura, fluxos e dados demonstrativos antes de implementação.
 
+## Documentação adicional obrigatória
+
+Leia também integralmente docs/33 a docs/37 antes de iniciar qualquer módulo, em especial as regras CFN, agenda, permissões, notificações e rastreabilidade.
+
 ## Regras de produto
 
 - Público inicial: um nutricionista autônomo e seus pacientes.
