@@ -101,7 +101,7 @@ Criar uma tabela para cada conflito encontrado:
 |---|---|---|---|---|---|---|
 
 Verificar especialmente:
-- documentos 00–53 entre si;
+- documentos 00–54 entre si;
 - README, CLAUDE, AGENTS e DEVELOPMENT;
 - prompts 18, 27, 45 e 46;
 - requisitos versus Issues;
@@ -171,6 +171,8 @@ Apresentar pelo menos uma alternativa à recomendação preferida. Explicar em q
 Quando propor tecnologia ou serviço, não afirmar preço, limite, disponibilidade ou conformidade sem fonte atual e data de verificação. Diferenciar preço promocional, preço de lista, camada gratuita e custo estimado.
 
 ## 8. Revisão de dados e cálculos
+
+Verificar docs/54 em conjunto com docs/06, 14, 38 e 48. Confrontar as condições de uso de TACO, TBCA, FoodData Central e Open Food Facts com as fontes oficiais atuais. Separar acesso online, API, cache, cópia, uso em cálculo, uso comercial, redistribuição, base derivada e imagens.
 
 Verificar:
 - proveniência por alimento e nutriente;
