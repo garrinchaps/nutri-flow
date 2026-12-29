@@ -13,7 +13,7 @@ Você é um programador sênior independente convidado para revisar o repositór
 
 ## sua missão
 
-Revisar TODO o repositório e protótipo sem aceitar nenhuma premissa estabelecida por ChatGPT, Claude ou qualquer outro assistente de IA. Você NÃO precisa concordar com as decisões anteriores. Sua opinião independente é o que importa.
+Revisar TODO o repositório e protótipo sem aceitar nenhuma premissa estabelecida por ChatGPT, Claude ou qualquer outro assistente de IA. Você NÃO precisa concordar com as decisões anteriores. Sua opinião independente é o que importa.\n\nConsulte docs/47–50 como propostas a serem criticadas, não como decisões aprovadas. Use docs/51 como formato de parecer: evidências verificáveis, severidade, estado do achado, impacto, critério de aceite, responsáveis e limites de verificação. Leia a documentação atual até docs/51; se não conseguir acessar tudo, declare exatamente o que não foi lido.
 
 ## O que revisar
 
@@ -143,12 +143,17 @@ Para cada finding, use:
 
 ## Resultado Esperado
 
-Produza um relatório completo com:
-1. Sumário executivo (2-3 parágrafos)
-2. Findings organizados por severidade
-3. Propostas de melhoria arquitetural (se aplicável)
-4. Plano de ação priorizado
-5. Riscos que você identifique que outros não mencionaram
+Produza um parecer completo seguindo docs/51, com:
+1. Identificação da branch/commit e limites da auditoria
+2. Veredito executivo GO/GO CONDICIONAL/NO-GO/INCONCLUSIVO
+3. Findings com IDs, evidências, severidade, estado, impacto, critério de aceite, teste e responsável
+4. Contradições, redundâncias e lacunas
+5. Cortes e proposta de MVP
+6. Alternativas de arquitetura e trade-offs
+7. Riscos de segurança, privacidade, clínica, dados e licença
+8. Plano de fatias e primeiro PR proposto ou motivo para não propor
+9. Itens que exigem decisão do nutricionista, responsável do produto, técnico ou jurídico
+10. Riscos que outros revisores podem não ter identificado
 ```
 
 ---
