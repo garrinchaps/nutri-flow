@@ -89,6 +89,11 @@ Uma plataforma integrada com duas experiências:
 | docs/35-IDENTIDADE-PERMISSOES-E-SEGURANCA-DO-PACIENTE.md | Papéis e acessos |
 | docs/36-NOTIFICACOES-COMUNICACAO-E-CAIXA-DE-ENTRADA.md | Comunicação e notificações |
 | docs/37-MATRIZ-DE-RASTREABILIDADE-E-DEFINITION-OF-DONE.md | Rastreabilidade e qualidade |
+| docs/38-DICIONARIO-DE-NUTRIENTES-E-ESTRUTURA-DO-ALIMENTO.md | Dicionário nutricional completo |
+| docs/39-CALCULADORAS-ANTROPOMETRIA-E-PLANEJAMENTO-ENERGETICO.md | Calculadoras e antropometria |
+| docs/40-INTEGRACOES-PORTABILIDADE-E-IMPORTACAO-EXPORTACAO.md | Integrações e portabilidade |
+| docs/41-PLATAFORMA-MULTIPROFISSIONAL-ORGANIZACOES-E-PLANOS.md | Evolução SaaS multi-profissional |
+| docs/42-CAPTURA-DE-ALIMENTOS-CODIGO-DE-BARRAS-E-ROTULO.md | Leitura assistida de rótulos e códigos |
 
 ## Protótipo visual
 
