@@ -12,13 +12,13 @@ Não criar código, instalar dependências, provisionar serviços, executar migr
 
 Leia integralmente:
 1. README.md, DEVELOPMENT.md, AGENTS.md, CONTRIBUTING.md, GOVERNANCE.md, SECURITY.md e LICENSE-DECISION.md.
-2. Todos os documentos numerados em docs/, de 00 a 50.
+2. Todos os documentos numerados em docs/, de 00 a 51.
 3. docs/adr/0000-template.md.
 4. Protótipo conceitual: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe
 
 Use o documento 46 para a auditoria inicial e o documento 27 como referência ampla para a fase futura de implementação. Não trate o prompt 27 como autorização para iniciar código.
 
-Leia também os documentos 47–50 como material de revisão: escopo proposto do MVP, registro de decisões ainda abertas, modelo de ameaças e protocolo de segurança clínica/cálculos. Esses documentos contêm propostas e critérios; não converta itens em decisões aprovadas sem validação dos responsáveis. Use-os para identificar cortes, perguntas bloqueadoras, riscos e evidências necessárias.
+Leia também os documentos 47–50 como material de revisão: escopo proposto do MVP, registro de decisões ainda abertas, modelo de ameaças e protocolo de segurança clínica/cálculos. O documento 51 padroniza o parecer e a classificação das evidências. Esses documentos contêm propostas e critérios; não converta itens em decisões aprovadas sem validação dos responsáveis. Use-os para identificar cortes, perguntas bloqueadoras, riscos e evidências necessárias.
 
 ## Papel de Claude
 
@@ -62,10 +62,11 @@ O programador humano pode propor arquitetura, tecnologia e implementação difer
 12. Dados reais de pacientes não entram em fixtures, Issues, screenshots, logs, analytics ou prompts externos.
 13. Nenhuma fonte alimentar é utilizada sem revisão de licença e condições.
 14. Não copiar código, textos, identidade, telas ou bases proprietárias do Avanutri ou de concorrentes.
-15. O escopo do MVP é proposta revisável; não implementar todos os módulos por padrão.
-16. O modelo de ameaças deve gerar testes negativos concretos antes de dados reais.
-17. Cálculos e regras clínicas exigem golden cases aprovados pelo nutricionista; nunca inventar valores esperados.
 15. Nenhuma alteração clínica é publicada sem revisão e aprovação profissional.
+16. O escopo do MVP é proposta revisável; não implementar todos os módulos por padrão.
+17. O modelo de ameaças deve gerar testes negativos concretos antes de dados reais.
+18. Cálculos e regras clínicas exigem golden cases aprovados pelo nutricionista; nunca inventar valores esperados.
+19. O parecer deve seguir docs/51, com evidência verificável e limites de inspeção declarados.
 
 ## Qualidade de execução
 
