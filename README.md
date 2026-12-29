@@ -1,17 +1,95 @@
-## Documentação para Colaboração Técnica
+# NutriFlow
 
-Este repositório contém documentação adicional específica para colaboração entre Claude Code e desenvolvedores humanos:
+**Plataforma de gestão nutricional e acompanhamento de pacientes.**
 
-### Guias de Desenvolvimento
+O NutriFlow é um projeto em fase de descoberta, especificação e revisão técnica. A proposta é criar duas experiências conectadas: um ambiente de trabalho rápido e confiável para nutricionistas e um aplicativo simples e claro para pacientes.
 
-- **DEVELOPMENT.md** - Guia completo de desenvolvimento para programadores independentes
-- **AGENTS.md** - Regras gerais para agentes de código (Claude Code e outros)
+> **Estado atual:** repositório público e documentação publicados; protótipo conceitual no Figma; aplicativo ainda não implementado. Nenhum dado real de paciente deve ser usado.
 
-### Documentos Técnicos (43-46)
+## Objetivo do produto
 
-- **docs/43-GUIA-TECNICO-PARA-DESENVOLVEDORES.md** - Guia técnico para desenvolvedores humanos
-- **docs/44-PROTOCOLO-DE-COLABORACAO-CLAUDE-E-DESENVOLVEDORES.md** - Protocolo de colaboração
-- **docs/45-PROMPT-DE-REVISAO-INDEPENDENTE-PARA-PROGRAMADOR.md** - Prompt para revisão independente
-- **docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md** - Prompt de arranque para Claude Code
+Construir um produto de referência em praticidade para:
+- cadastrar e acompanhar pacientes;
+- organizar anamnese, avaliações e consultas;
+- pesquisar alimentos com proveniência, preparo, porções e dados nutricionais rastreáveis;
+- montar, revisar, versionar e publicar planos alimentares;
+- gerenciar substituições e solicitações dos pacientes;
+- organizar receitas, medidas e listas de compras;
+- acompanhar a evolução e comunicar-se com pacientes;
+- entregar cada plano pelo aplicativo, por link privado de e-mail ou PDF;
+- monitorar segurança, qualidade, desempenho, disponibilidade e integridade dos dados.
 
-Estes documentos complementam a documentação existente (00-42) e estabelecem as regras de colaboração profissional entre desenvolvedores humanos e agentes de código.
+O objetivo não é copiar o Avanutri nem qualquer concorrente. O benchmark é funcional e baseado em materiais públicos; código, marca, textos, telas e bases proprietárias não serão copiados.
+
+## Princípios inegociáveis
+
+1. O nutricionista mantém autonomia e responsabilidade sobre a prescrição.
+2. Dados de pacientes são privados e isolados por conta.
+3. Dado nutricional ausente não é zero.
+4. Todo valor tem unidade, base, fonte, versão e estado de qualidade.
+5. Plano publicado é versionado e não muda retroativamente.
+6. Pedido de substituição não altera dieta sem regra autorizada ou aprovação profissional.
+7. IA e algoritmos apoiam o trabalho; não diagnosticam nem prescrevem autonomamente.
+8. Nenhuma alteração clínica, de segurança ou de dados é considerada pronta sem testes e revisão adequada.
+
+## Acesso rápido
+
+- **Guia geral:** [DEVELOPMENT.md](DEVELOPMENT.md)
+- **Instruções para Claude:** [CLAUDE.md](CLAUDE.md)
+- **Regras para agentes:** [AGENTS.md](AGENTS.md)
+- **Contribuição:** [CONTRIBUTING.md](CONTRIBUTING.md)
+- **Governança:** [GOVERNANCE.md](GOVERNANCE.md)
+- **Segurança:** [SECURITY.md](SECURITY.md)
+- **Decisão de licença:** [LICENSE-DECISION.md](LICENSE-DECISION.md)
+- **Documentação numerada (00–46):** [docs/](docs/)
+- **Template ADR:** [docs/adr/0000-template.md](docs/adr/0000-template.md)
+- **Issues e backlog:** [GitHub Issues](https://github.com/garrinchaps/nutri-flow/issues)
+- **Protótipo conceitual:** [Figma — NutriFlow](https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe)
+
+## Documentos essenciais
+
+| Documento | Finalidade |
+|---|---|
+| [00 — Visão e princípios](docs/00-VISAO-E-PRINCIPIOS.md) | Visão, valor e limites do produto |
+| [03 — Requisitos funcionais](docs/03-REQUISITOS-FUNCIONAIS.md) | Catálogo de funcionalidades |
+| [05 — Montador de dietas](docs/05-MONTADOR-DE-DIETAS.md) | Fluxo central do nutricionista |
+| [06 — Base de alimentos](docs/06-BASE-DE-ALIMENTOS.md) | Fontes, proveniência e qualidade |
+| [07 — Substituições](docs/07-SUBSTITUICOES-E-RECOMENDACOES.md) | Equivalências e pedidos de revisão |
+| [09 — Privacidade e segurança](docs/09-PRIVACIDADE-E-SEGURANCA.md) | Proteção de dados e acessos |
+| [19 — Entrega e PDF](docs/19-RELATORIOS-PDF-EMAIL-E-COMPARTILHAMENTO.md) | Aplicativo, e-mail e documentos |
+| [24 — Benchmark](docs/24-BENCHMARK-DE-REFERENCIA-FUNCIONAL.md) | Referências públicas de mercado |
+| [27 — Prompt mestre](docs/27-PROMPT-MESTRE-CLAUDE-EXECUCAO-INTEGRAL.md) | Especificação ampla de execução |
+| [33 — Regras profissionais](docs/33-REGULACAO-PROFISSIONAL-CFN-856-2026.md) | Requisitos éticos e profissionais |
+| [43 — Guia técnico](docs/43-GUIA-TECNICO-PARA-DESENVOLVEDORES.md) | Orientação arquitetural flexível |
+| [44 — Colaboração](docs/44-PROTOCOLO-DE-COLABORACAO-CLAUDE-E-DESENVOLVEDORES.md) | Trabalho entre Claude e humanos |
+| [45 — Revisão independente](docs/45-PROMPT-DE-REVISAO-INDEPENDENTE-PARA-PROGRAMADOR.md) | Auditoria do programador humano |
+| [46 — Arranque do Claude](docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md) | Primeira análise sem alterar código |
+
+## Colaboração
+
+O projeto prevê revisão independente entre Claude Code e programadores humanos. Qualquer participante pode questionar requisitos, propor refatoração ou defender outra arquitetura. Decisões são justificadas, registradas e revisadas; nenhum agente é autoridade final.
+
+- O programador humano pode trabalhar em fork ou branch própria e enviar Pull Request.
+- Claude deve começar pelo modo de análise definido no documento 46.
+- A branch `main` não deve ser usada para desenvolvimento cotidiano.
+- Recomenda-se proteger `main` com Pull Requests e revisão; a configuração efetiva deve ser conferida em GitHub Settings.
+- Mudanças arquiteturais relevantes devem ter ADR.
+
+## Stack e licença
+
+A stack de produção ainda não foi aprovada. Monólito modular, Next.js/TypeScript, PostgreSQL e Supabase são hipóteses para avaliação, não decisões obrigatórias.
+
+O repositório está público, mas uma licença de código ainda não foi escolhida. Consulte [LICENSE-DECISION.md](LICENSE-DECISION.md). Visibilidade pública não equivale a concessão de licença de reutilização.
+
+## Próxima etapa
+
+1. Claude realiza a análise do documento 46, sem alterar arquivos.
+2. O programador humano realiza a revisão independente do documento 45.
+3. As análises são comparadas e divergências são registradas.
+4. O nutricionista valida fluxos e regras clínicas.
+5. A equipe aprova stack, arquitetura, orçamento e primeiro PR.
+6. A implementação começa por fatias verticais testáveis, em branches e Pull Requests.
+
+## Aviso
+
+O NutriFlow ainda não está pronto para uso clínico, não armazena prontuários reais e não substitui software profissional. Antes de qualquer piloto com pacientes, serão necessários implementação, testes, validação clínica, revisão jurídica/regulatória, controles de segurança, backup e procedimento de suporte.
