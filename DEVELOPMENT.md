@@ -42,7 +42,7 @@ cd nutri-flow
 ### 3. Análise Inicial
 
 Antes de escrever qualquer código:
-- Leia toda a documentação em `docs/` (especialmente 00-42)
+- Leia toda a documentação em `docs/` (especialmente 00-46)
 - Leia `CLAUDE.md`, `AGENTS.md` e `DEVELOPMENT.md`
 - Leia `SECURITY.md`, `CONTRIBUTING.md` e `GOVERNANCE.md`
 - Analise o protótipo Figma
@@ -104,7 +104,7 @@ Uma tarefa está pronta para desenvolvimento quando:
 - [ ] Critérios de aceite definidos
 - [ ] Riscos identificados
 - [ ] Dependências mapeadas
-- [ ] Sem ambiguidade deescopo
+- [ ] Sem ambiguidade de escopo
 
 ## Definition of Done
 
