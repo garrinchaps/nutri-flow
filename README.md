@@ -41,7 +41,7 @@ O objetivo não é copiar o Avanutri nem qualquer concorrente. O benchmark é fu
 - **Governança:** [GOVERNANCE.md](GOVERNANCE.md)
 - **Segurança:** [SECURITY.md](SECURITY.md)
 - **Decisão de licença:** [LICENSE-DECISION.md](LICENSE-DECISION.md)
-- **Documentação numerada (00–52):** [docs/](docs/)
+- **Documentação numerada (00–53):** [docs/](docs/)
 - **Template ADR:** [docs/adr/0000-template.md](docs/adr/0000-template.md)
 - **Issues e backlog:** [GitHub Issues](https://github.com/garrinchaps/nutri-flow/issues)
 - **Protótipo conceitual:** [Figma — NutriFlow](https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe)
