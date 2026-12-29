@@ -76,6 +76,7 @@ Leia integralmente, nesta ordem:
 - docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md
 - docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md
 - docs/52-GOVERNANCA-GITHUB-PROTECAO-E-COLABORACAO.md
+- docs/53-TRIAGEM-DO-BACKLOG-E-ALINHAMENTO-MVP.md
 
 ### Documentos de Governance
 - README.md
@@ -149,6 +150,9 @@ Avalie docs/49 contra a arquitetura observada. Identifique ameaças ausentes, co
 
 ### 3.8 Segurança clínica e cálculo
 Avalie docs/50 e docs/22, 38 e 39 em conjunto. Identifique falhas de unidade, base, preparo, rendimento, valores ausentes, arredondamento, versão de fonte, snapshot e substituição. Diga quais golden cases precisam ser criados/aprovados pelo nutricionista e quais dados/decisões ainda impedem um piloto.
+
+### 3.10 Triagem do backlog
+Use docs/53 para avaliar o alinhamento entre o backlog atual e o MVP. Inspecione as Issues abertas #1–#38 e compare os corpos, critérios de aceite, dependências e histórico com a triagem proposta. Identifique itens duplicados, parcialmente sobrepostos, dependências e prioridades que você alteraria, justificando por evidência. Não altere Issues, labels, milestones ou estados durante a auditoria.
 
 ### 3.9 Governança GitHub e colaboração
 Avalie docs/52 e o estado efetivo do repositório: branch padrão, branch protection/rulesets, exigência de PR, revisões, workflows, status checks, CODEOWNERS, permissões do GitHub Actions, secrets e acesso do programador humano. Marque cada item como CONFIGURADO, NÃO CONFIGURADO, NÃO VERIFICADO, BLOQUEADO ou NÃO APLICÁVEL. Não alegue que main está protegida sem verificar a configuração real.
