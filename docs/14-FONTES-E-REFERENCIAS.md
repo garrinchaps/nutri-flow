@@ -47,3 +47,13 @@ Antes de produção, registrar resolução/norma aplicável, texto, vigência, i
 ## Cautela
 
 Não usar blog comercial como autoridade para regra clínica. Descrição de marketing não vira requisito confirmado. Registrar data de acesso e versão. Para regra legal, fonte oficial e revisão qualificada.
+
+
+## Ética profissional e incidentes — atualização 29/12/2026
+
+- Resolução CFN nº 856, de 25/04/2026, Código de Ética e Conduta da(o) Nutricionista, publicada no DOU em 28/04/2026: https://www.in.gov.br/en/web/dou/-/resolucao-cfn-n-856-de-25-de-abril-de-2026-702049681
+  - Arts. 22–24: consentimento informado, sigilo/privacidade/segurança e identificação profissional.
+  - Arts. 34–37: tecnologia e IA como apoio, validação crítica pelo nutricionista, proteção/minimização de dados e transparência quanto ao uso de automação.
+  - Art. 45: Telenutrição, sujeita às normas específicas aplicáveis.
+- Resolução CD/ANPD nº 15, de 24/04/2024, regulamento de comunicação de incidente de segurança: https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024
+  - A aplicação de prazos, exceções e disposições para agentes de pequeno porte deve ser revisada para o caso concreto.
