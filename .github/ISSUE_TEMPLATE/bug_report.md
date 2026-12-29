@@ -1,50 +1,57 @@
-# Bug Report
+# Relato de bug
 
 ## Ambiente
 
-- **Navegador/Dispositivo:** [ex: Chrome 120, Windows 11]
-- **Ambiente:** [ex: desenvolvimento, staging, produção]
-- **Versão/Commit:** [ex: main@abc1234]
-- **Papel do usuário:** [ex: nutricionista, paciente]
+- **Navegador/dispositivo:** [ex.: Chrome, Android, iOS]
+- **Ambiente:** [local, staging, produção]
+- **Branch/commit/versão:** [identificador exato]
+- **Papel:** [nutricionista, paciente, administrador]
+- **Data e fuso:** [quando ocorreu]
 
-## Passos para Reproduzir
+## Passos para reproduzir
 
-1. [Primeiro passo]
-2. [Segundo passo]
-3. [Terceiro passo]
-4. [...]
+1. [Passo 1]
+2. [Passo 2]
+3. [Passo 3]
 
-## Comportamento Esperado
+Use somente contas e dados sintéticos para reproduzir.
 
-[Descreva o que deveria acontecer]
+## Comportamento esperado
 
-## Comportamento Atual (Real)
+[O que deveria acontecer?]
 
-[Descreva o que está acontecendo]
+## Comportamento observado
 
-## Evidência Sanitizada
+[O que ocorreu de fato?]
 
-[Anexe logs, screenshots ou vídeos SEM dados reais de pacientes. Sanitize qualquer PII.]
+## Evidência sanitizada
 
-- [ ] Nenhum dado real de paciente incluído
-- [ ] Nenhum segredo ou credencial incluído
-- [ ] Logs sanitizados
+[Logs, captura de tela ou vídeo sem dados reais, identificadores, tokens ou credenciais.]
+
+- [ ] Sem dados reais de pacientes ou informação reidentificável
+- [ ] Sem segredo, token ou credencial
+- [ ] Logs e screenshots sanitizados
+- [ ] Evidência permite reproduzir o problema
 
 ## Impacto
 
-- **Severidade:** [ ] Crítica [ ] Alta [ ] Média [ ] Baixa
-- **Frequência:** [ ] Sempre [ ] Frequentemente [ ] Às vezes [ ] Raramente
-- **Trabalho:** [ ] Bloqueante [ ] Prejudica produtividade [ ] Incômodo menor
+- **Severidade:** [CRÍTICA / ALTA / MÉDIA / BAIXA]
+- **Frequência:** [sempre / frequentemente / às vezes / raramente]
+- **Usuários afetados:** [quem e quantos, se conhecido]
+- **Contorno disponível:** [sim/não; descreva]
 
-## Segurança / Dados Clínicos
+## Segurança, privacidade ou clínica
 
-- [ ] Este bug não envolve segurança
-- [ ] Este bug envolve segurança (descreva abaixo)
-- [ ] Este bug envolve dados clínicos ou de pacientes (descreva abaixo)
+- [ ] Não envolve segurança, privacidade ou dado clínico
+- [ ] Pode envolver acesso indevido ou isolamento entre pacientes
+- [ ] Pode envolver cálculo, unidade, alimento ou prescrição
+- [ ] Pode envolver vazamento em log, arquivo, e-mail ou notificação
+- [ ] Pode envolver perda/corrupção de dados
 
-**Descrição de segurança/dados:**
-[Se aplicável, descreva o risco de segurança ou envolvimento de dados clínicos]
+**Descrição sem dados sensíveis:** [explique o cenário, não cole conteúdo de pacientes.]
 
-## Contexto Adicional
+## Contexto e referências
 
-[Qualquer outra informação relevante]
+[Issue, requisito, tela, operação e horário aproximado.]
+
+**Importante:** não publique detalhes exploráveis de vulnerabilidades em Issue pública. Siga SECURITY.md e use canal privado apropriado quando estiver disponível.
