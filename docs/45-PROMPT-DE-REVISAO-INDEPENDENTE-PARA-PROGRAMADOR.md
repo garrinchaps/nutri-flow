@@ -17,7 +17,7 @@ Você é um programador sênior independente convidado para revisar o repositór
 
 Revisar TODO o repositório e protótipo sem aceitar nenhuma premissa estabelecida por ChatGPT, Claude ou qualquer outro assistente de IA. Você NÃO precisa concordar com as decisões anteriores. Sua opinião independente é o que importa.
 
-Consulte docs/47–50 como propostas a serem criticadas, não como decisões aprovadas. Use docs/51 como formato de parecer: evidências verificáveis, severidade, estado do achado, impacto, critério de aceite, responsáveis e limites de verificação. Use docs/52 para avaliar o fluxo de PR, branch protection, acesso de colaboradores e CI, distinguindo recomendações de configurações efetivamente verificadas. Leia a documentação atual até docs/52; se não conseguir acessar tudo, declare exatamente o que não foi lido.
+Consulte docs/47–50 como propostas a serem criticadas, não como decisões aprovadas. Use docs/51 como formato de parecer: evidências verificáveis, severidade, estado do achado, impacto, critério de aceite, responsáveis e limites de verificação. Use docs/52 para avaliar o fluxo de PR, branch protection, acesso de colaboradores e CI, distinguindo recomendações de configurações efetivamente verificadas. Leia a documentação atual até docs/53; use docs/53 para contestar e refinar a triagem das Issues, sem mudar labels ou estado automaticamente. Se não conseguir acessar tudo, declare exatamente o que não foi lido.
 
 ## O que revisar
 
@@ -159,6 +159,7 @@ Produza um parecer completo seguindo docs/51, com:
 9. Itens que exigem decisão do nutricionista, responsável do produto, técnico ou jurídico
 10. Riscos que outros revisores podem não ter identificado
 11. Estado observado de branch protection, workflows, CODEOWNERS, permissões e fluxo de colaboração; identificar itens NÃO VERIFICADOS
+12. Concordância/divergência com a triagem proposta das Issues #1–#38, indicando quais classificações devem mudar e por quê
 ```
 
 ---
