@@ -1,0 +1,139 @@
+# 33 — Regulamentação profissional: CFN 856/2026, tecnologia e privacidade
+
+**Referência de atualização: 29/12/2026.** Este documento converte trechos da norma em requisitos de produto. Não é parecer jurídico; aplicabilidade e interpretação devem ser validadas com o nutricionista responsável e assessoria competente.
+
+## 1. Norma de referência
+
+A Resolução CFN nº 856, de 25 de abril de 2026, aprovou o Código de Ética e Conduta da(o) Nutricionista. Foi publicada no Diário Oficial da União em 28/04/2026, edição 78, seção 1, página 178. Seu artigo 117 prevê vigência após 90 dias da publicação. Na data deste documento, o período de vacância já transcorreu.
+
+Fonte oficial certificada: https://www.in.gov.br/en/web/dou/-/resolucao-cfn-n-856-de-25-de-abril-de-2026-702049681
+
+## 2. Dispositivos particularmente relevantes ao NutriFlow
+
+### Art. 22 — consentimento informado
+O nutricionista deve manter o indivíduo ou representante informado, mediante consentimento informado, sobre objetivos, procedimentos, benefícios e riscos relacionados à conduta profissional.
+
+**Requisito de produto:**
+- suportar registro de informação prestada e aceite quando aplicável;
+- separar consentimento de atendimento, pesquisa, uso de imagem, comunicação e outras finalidades;
+- guardar versão, data, responsável e evidência adequada;
+- permitir revogação/atualização quando juridicamente aplicável;
+- não tratar um checkbox genérico como autorização irrestrita.
+
+### Art. 23 — sigilo, privacidade e segurança
+O Código exige sigilo, privacidade e segurança das informações, e reconhece o direito ao consentimento informado quanto ao uso e compartilhamento de dados pessoais e sensíveis, observadas as leis, salvo exigência legal.
+
+**Requisito de produto:**
+- mínimo acesso necessário;
+- isolamento por paciente;
+- controle de acesso a mensagens, planos, anexos e relatórios;
+- armazenamento privado;
+- e-mail/notificação sem dados clínicos desnecessários;
+- registro de acesso/alteração;
+- política de retenção e resposta a incidente;
+- transparência sobre fornecedores e compartilhamentos.
+
+### Art. 24 — identificação profissional
+O profissional deve identificar-se com profissão, nome e número de inscrição no CRN quando praticar/usar autoridade profissional em meios físicos ou virtuais, e declarar conflitos de interesse pertinentes.
+
+**Requisito de produto:**
+- perfil profissional com nome, título permitido, CRN/UF e dados de contato necessários;
+- documentos e comunicações podem exibir identificação correta;
+- não inventar nem assumir registro profissional;
+- estados de validação de identidade e cadastro profissional.
+
+### Arts. 34 e 35 — tecnologia e IA como apoio
+O Código permite ferramentas tecnológicas e sistemas automatizados como apoio, sob uso ético, responsável, transparente e baseado em evidência; proteção e confidencialidade dos dados; o profissional responde por suas condutas. Ferramentas/IA não podem substituir interação direta, análise técnica ou autonomia profissional. Recomendações e predições devem ser avaliadas criticamente e validadas pelo nutricionista antes de orientar decisão.
+
+**Requisito de produto:**
+- IA não publica dietas nem executa conduta clínica;
+- cada recomendação é identificada como sugestão;
+- o profissional pode aceitar, editar ou rejeitar;
+- grava modelo/versão/justificativa em decisões assistidas;
+- fornece explicação dos fatores relevantes;
+- mantém fallback manual;
+- não esconde incerteza;
+- não extrapola competência profissional.
+
+### Art. 36 — proteção e minimização
+O uso de tecnologias deve respeitar a proteção de dados pessoais, especialmente dados sensíveis e de crianças/adolescentes, com medidas técnicas/organizacionais de segurança, sigilo e minimização ou anonimização.
+
+**Requisito de produto:**
+- inventário e minimização de dados;
+- identificação de menores e fluxo com representante legal quando aplicável;
+- separação de dados de treino/analytics;
+- logs sanitizados;
+- storage protegido;
+- threat model e testes de isolamento;
+- acesso de suporte limitado e auditado.
+
+### Art. 37 — transparência sobre uso de automação
+Em comunicações, materiais ou pesquisas produzidos com suporte de IA ou automação, o Código exige indicação do uso de ferramentas automatizadas e declaração de patrocínios/conflitos pertinentes.
+
+**Requisito de produto:**
+- relatórios, documentos e materiais gerados com automação devem permitir sinalização clara e contextual;
+- profissional decide quando incluir nota, conforme natureza do material e aplicação da norma;
+- modelos de PDF/e-mail devem ter campo de transparência;
+- não afirmar que conteúdo foi integralmente produzido pelo profissional quando houve geração automatizada;
+- patrocínio/conflito não pode ser escondido.
+
+### Art. 38 — simulações e resultados
+O Código veda uso de IA generativa para criar/manipular imagens, vídeos ou áudios que simulem pessoas reais ou resultados clínicos de modo enganoso.
+
+**Requisito de produto:**
+- não gerar foto de paciente ou antes/depois fictício para parecer resultado real;
+- imagens demonstrativas devem ser claramente identificadas;
+- não criar imagens que prometam resultados;
+- dados visuais de evolução devem vir de avaliações reais autorizadas e ter contexto.
+
+### Art. 45 — Telenutrição
+O Código reconhece o direito de atuação por Telenutrição desde que atendidas as normas que regulamentam a modalidade.
+
+**Requisito de produto:**
+- não presumir que app ou chat substitui consulta;
+- manter canais de atendimento e documentação de consulta separados de mensagens informais;
+- validar regras específicas de Telenutrição e eventuais normas complementares antes de habilitar teleatendimento;
+- suportar identificação do profissional, registro e privacidade quando o módulo for aprovado.
+
+## 3. LGPD e ANPD
+
+Dados referentes à saúde são dados pessoais sensíveis na LGPD. A hipótese legal deve ser determinada por finalidade e contexto; consentimento não deve ser usado como resposta automática para todo tratamento.
+
+A Resolução CD/ANPD nº 15, de 24/04/2024, estabelece regra de comunicação de incidente pelo controlador à ANPD e aos titulares, quando aplicável, em três dias úteis, ressalvado prazo de legislação específica, e exige registro/documentação. A aplicação concreta, inclusive regras para agentes de pequeno porte e exceções, deve ser verificada com orientação jurídica.
+
+Fonte oficial: https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024
+
+## 4. Controles antes do primeiro paciente real
+
+- inventário de dados e finalidades;
+- papel de controlador/operador definido;
+- base legal por finalidade;
+- contratos e suboperadores avaliados;
+- política de privacidade;
+- termos/consentimentos adequados;
+- registro profissional correto;
+- matriz de acesso;
+- testes negativos de isolamento;
+- logs e analytics sanitizados;
+- storage privado;
+- exportação e direitos do titular;
+- retenção e descarte;
+- resposta a incidentes;
+- backups e restauração;
+- validação de fluxo de Telenutrição, se habilitado;
+- processo para aprovar conteúdo gerado por IA.
+
+## 5. Gates de release
+
+Nenhuma função com impacto clínico será publicada sem:
+1. responsável clínico identificado;
+2. norma/fonte revisada;
+3. critérios de aceite;
+4. casos de teste;
+5. evidência de validação;
+6. registro de versão;
+7. plano de rollback.
+
+## 6. Limites
+
+Este documento é uma tradução de requisitos para o projeto. Não determina automaticamente a hipótese legal do consultório, não substitui parecer profissional e não atesta conformidade do sistema.
