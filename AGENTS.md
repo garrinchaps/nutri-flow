@@ -21,7 +21,7 @@ Antes de qualquer alteração, leia obrigatoriamente:
 6. `CONTRIBUTING.md` — como contribuir
 7. `GOVERNANCE.md` — governança do projeto
 8. `LICENSE-DECISION.md` — decisão de licença
-9. `docs/00` a `docs/46` — documentação completa do projeto
+9. `docs/00` a `docs/50` — documentação completa do projeto
 10. Protótipo Figma: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe
 
 ## Regra 2: Branch Própria
@@ -43,6 +43,7 @@ Antes de qualquer alteração, leia obrigatoriamente:
 
 - Não altere documentos de planejamento publicados sem autorização
 - Mudanças em `docs/` exigem justificativa e, idealmente, ADR
+- Documentos 47–50 são propostas e protocolos de revisão, não decisões aprovadas automaticamente
 - Documentos de requisitos e princípios inegociáveis não podem ser alterados unilateralmente
 
 ## Regra 5: Null vs Zero
