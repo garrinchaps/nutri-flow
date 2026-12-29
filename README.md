@@ -84,6 +84,11 @@ Uma plataforma integrada com duas experiências:
 | docs/30-INTERNACIONALIZACAO-E-LOCALIZACAO.md | Preparação para outros países |
 | docs/31-REQUISITOS-NAO-FUNCIONAIS-E-SLOS.md | Desempenho e confiabilidade |
 | docs/32-RUNBOOK-DE-OPERACAO-E-INCIDENTES.md | Operação e incidentes |
+| docs/33-REGULACAO-PROFISSIONAL-CFN-856-2026.md | Ética, IA, privacidade e CFN 856/2026 |
+| docs/34-AGENDA-CONSULTAS-E-FLUXO-DO-ATENDIMENTO.md | Agenda e jornada de consulta |
+| docs/35-IDENTIDADE-PERMISSOES-E-SEGURANCA-DO-PACIENTE.md | Papéis e acessos |
+| docs/36-NOTIFICACOES-COMUNICACAO-E-CAIXA-DE-ENTRADA.md | Comunicação e notificações |
+| docs/37-MATRIZ-DE-RASTREABILIDADE-E-DEFINITION-OF-DONE.md | Rastreabilidade e qualidade |
 
 ## Protótipo visual
 
