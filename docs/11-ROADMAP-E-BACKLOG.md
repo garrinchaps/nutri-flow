@@ -1,5 +1,7 @@
 # 11 — Roadmap e backlog
 
+**Nota de escopo:** este roadmap descreve a evolução possível do produto, não um compromisso de implementar todas as fases no MVP. Para cortes, fatias verticais e gates do MVP, seguir docs/47. Para a triagem proposta das Issues #1–#38, consultar docs/53. As prioridades deste documento devem ser interpretadas junto com esses dois documentos, não como autorização automática para executar todo o backlog.
+
 ## Fase 0 — Descoberta e especificação (atual)
 
 Entregas: visão, benchmark, entrevista/observação, jornadas, requisitos, protótipos, modelo de dados, riscos, arquitetura, custo e aceite.
@@ -64,16 +66,19 @@ Gate: sem falha crítica, tarefas concluídas e operação sustentável.
 
 Melhoria por evidência, custo, capacidade, segurança, suporte, atualização e possível multi-profissional/app nativo.
 
-## Prioridade
+## Prioridade ampla do produto
 
-1. Segurança/integridade.
-2. Busca e montagem.
-3. Publicação versionada.
-4. Paciente e clareza.
-5. Substituição e pedidos.
-6. Base e governança.
-7. Receitas/compras/acompanhamento.
-8. Recomendação avançada.
+A ordem abaixo é uma visão de alto nível, não substitui o recorte do MVP:
+1. Segurança, autorização e integridade.
+2. Catálogo licenciado e cálculos confiáveis.
+3. Busca, montagem e revisão.
+4. Publicação versionada e entrega ao paciente.
+5. Substituições controladas.
+6. Receitas, compras e acompanhamento.
+7. Agenda, mensagens e integrações.
+8. Recomendações avançadas, IA e expansão SaaS.
+
+No primeiro ciclo, aplicar a sequência e os cortes de docs/47 e docs/53. Não iniciar itens dos grupos 6–8 apenas porque aparecem no roadmap.
 
 ## Definition of Done
 
