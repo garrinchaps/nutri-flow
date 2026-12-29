@@ -101,7 +101,7 @@ Criar uma tabela para cada conflito encontrado:
 |---|---|---|---|---|---|---|
 
 Verificar especialmente:
-- documentos 00–52 entre si;
+- documentos 00–53 entre si;
 - README, CLAUDE, AGENTS e DEVELOPMENT;
 - prompts 18, 27, 45 e 46;
 - requisitos versus Issues;
@@ -198,7 +198,7 @@ Para cada problema, indicar se impede:
 
 ## 9. Segurança, privacidade e regulação
 
-Avaliar docs/09, 33, 35, 49 e 52, SECURITY.md e decisões de infraestrutura.
+Avaliar docs/09, 33, 35, 49, 52 e 53, SECURITY.md e decisões de infraestrutura.
 
 Cobrir:
 - identidade e autorização server-side;
@@ -298,6 +298,10 @@ Quando houver parecer de Claude e de programador humano, construir:
 |---|---|---|---|---|---|---|
 
 Não fazer média de opiniões. Resolver conflitos por evidência, teste, impacto, custo e autoridade competente. Preservar opiniões minoritárias relevantes e explicar por que não foram escolhidas.
+
+## 15.1 Triagem do backlog
+
+Comparar as Issues atuais com docs/47 e docs/53. Indicar quais são gates, MVP, pós-MVP ou futuro; encontrar duplicatas e dependências; justificar qualquer divergência. Não aplicar labels nem mudar estados durante a auditoria.
 
 ## 16. Resultado final exigido
 
