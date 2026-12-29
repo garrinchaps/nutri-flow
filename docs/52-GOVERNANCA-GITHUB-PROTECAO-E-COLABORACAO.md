@@ -239,6 +239,6 @@ Consultar as páginas atuais antes de mudar configurações, pois a interface e 
 
 ## 14. Relação com outros documentos
 
-Complementa README.md, GOVERNANCE.md, SECURITY.md, CONTRIBUTING.md, DEVELOPMENT.md, AGENTS.md, docs/25, docs/32, docs/37 e docs/44.
+Complementa README.md, GOVERNANCE.md, SECURITY.md, CONTRIBUTING.md, DEVELOPMENT.md, AGENTS.md, docs/25, docs/32, docs/37, docs/44 e docs/53.
 
 **Regra final:** branch protection, CI e revisão devem reduzir o risco de erro humano, não criar uma falsa impressão de segurança. Configuração não verificada é configuração desconhecida.
