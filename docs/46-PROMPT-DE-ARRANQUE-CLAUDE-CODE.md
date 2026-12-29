@@ -73,6 +73,7 @@ Leia integralmente, nesta ordem:
 - docs/49-MODELO-DE-AMEACAS-E-CASOS-DE-ABUSO.md
 - docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md
 - docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md
+- docs/52-GOVERNANCA-GITHUB-PROTECAO-E-COLABORACAO.md
 
 ### Documentos de Governance
 - README.md
@@ -99,7 +100,7 @@ Analise o protótipo em: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe
 
 ## Passo 3: Produzir Análise
 
-Use o formato do documento 51 como estrutura obrigatória do parecer. Entregue veredito executivo, achados com IDs, evidências, severidade, estado de verificação, contradições, decisões pendentes, cortes do MVP, riscos, fatias e primeiro PR proposto. Declare explicitamente o que não conseguiu verificar. Não repita a documentação: avalie e conteste suas premissas.
+Use o formato do documento 51 como estrutura obrigatória do parecer. Entregue veredito executivo, achados com IDs, evidências, severidade, estado de verificação, contradições, decisões pendentes, cortes do MVP, riscos, governança GitHub, fatias e primeiro PR proposto. Declare explicitamente o que não conseguiu verificar. Não repita a documentação: avalie e conteste suas premissas.
 
 ### 3.1 Inventário
 Liste tudo que existe no repositório:
@@ -146,6 +147,9 @@ Avalie docs/49 contra a arquitetura observada. Identifique ameaças ausentes, co
 
 ### 3.8 Segurança clínica e cálculo
 Avalie docs/50 e docs/22, 38 e 39 em conjunto. Identifique falhas de unidade, base, preparo, rendimento, valores ausentes, arredondamento, versão de fonte, snapshot e substituição. Diga quais golden cases precisam ser criados/aprovados pelo nutricionista e quais dados/decisões ainda impedem um piloto.
+
+### 3.9 Governança GitHub e colaboração
+Avalie docs/52 e o estado efetivo do repositório: branch padrão, branch protection/rulesets, exigência de PR, revisões, workflows, status checks, CODEOWNERS, permissões do GitHub Actions, secrets e acesso do programador humano. Marque cada item como CONFIGURADO, NÃO CONFIGURADO, NÃO VERIFICADO, BLOQUEADO ou NÃO APLICÁVEL. Não alegue que main está protegida sem verificar a configuração real.
 
 ## Passo 4: Comparar com Programador Humano
 
