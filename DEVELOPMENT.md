@@ -42,7 +42,7 @@ cd nutri-flow
 ### 3. Análise Inicial
 
 Antes de escrever qualquer código:
-- Leia toda a documentação em `docs/` (especialmente 00-46)
+- Leia toda a documentação em `docs/` (00-54), priorizando 47–54 para escopo, decisões, ameaças, segurança clínica, parecer, governança GitHub, triagem do backlog e licenças alimentares
 - Leia `CLAUDE.md`, `AGENTS.md` e `DEVELOPMENT.md`
 - Leia `SECURITY.md`, `CONTRIBUTING.md` e `GOVERNANCE.md`
 - Analise o protótipo Figma
@@ -138,6 +138,14 @@ Ordem recomendada de leitura:
 14. `docs/44-PROTOCOLO-DE-COLABORACAO-CLAUDE-E-DESENVOLVEDORES.md` — Protocolo de colaboração
 15. `docs/45-PROMPT-DE-REVISAO-INDEPENDENTE-PARA-PROGRAMADOR.md` — Prompt de revisão
 16. `docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md` — Prompt de arranque
+17. `docs/47-ESCOPO-DO-MVP-E-FATIAS-VERTICAIS.md` — Escopo proposto do MVP
+18. `docs/48-REGISTRO-DE-DECISOES-ABERTAS.md` — Registro de decisões abertas
+19. `docs/49-MODELO-DE-AMEACAS-E-CASOS-DE-ABUSO.md` — Modelo de ameaças
+20. `docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md` — Segurança clínica e cálculos
+21. `docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md` — Modelo de parecer de auditoria
+22. `docs/52-GOVERNANCA-GITHUB-PROTECAO-E-COLABORACAO.md` — Governança GitHub e proteção da main
+23. `docs/53-TRIAGEM-DO-BACKLOG-E-ALINHAMENTO-MVP.md` — Triagem proposta das Issues
+24. `docs/54-MATRIZ-DE-LICENCAS-E-FONTES-ALIMENTARES.md` — Matriz de licenças e fontes alimentares
 
 ## Checklist de Setup (preencher quando stack for decidida)
 

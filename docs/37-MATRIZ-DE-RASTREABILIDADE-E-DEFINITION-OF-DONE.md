@@ -94,7 +94,14 @@ A revisão independente deve:
 
 Não confundir ausência de erro encontrado com prova de segurança.
 
-## 8. Métricas de valor
+## 8. Aplicação ao backlog atual
+
+- Toda Issue deve estar associada a um requisito, usuário, evidência, prioridade proposta, tela/regra, critério de aceite e responsável.
+- Usar docs/53 para relacionar as Issues abertas ao escopo proposto do MVP.
+- A triagem de docs/53 não muda automaticamente prioridade, estado ou milestone; a equipe precisa aprovar a classificação.
+- Não mover Issue para PRONTO_PARA_IMPLEMENTAR sem resolver dependências P0 e a Definition of Ready.
+
+## 9. Métricas de valor
 
 - minutos por montagem;
 - ações por tarefa;

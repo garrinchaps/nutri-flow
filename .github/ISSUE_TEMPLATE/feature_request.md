@@ -1,68 +1,82 @@
-# Feature Request
+# Proposta de funcionalidade
 
-## Problema
+## Problema real
 
-[Descreva o problema que esta feature resolveria. Que dor do usuário ela endereça?]
+[Qual tarefa ou dificuldade do usuário precisa melhorar?]
 
-## Usuário
-
-[Quem se beneficiaria desta feature? Qual persona?]
+## Usuário e contexto
 
 - [ ] Nutricionista
 - [ ] Paciente
 - [ ] Administrador
-- [ ] Outro: _________
+- [ ] Operação/suporte
+- [ ] Outro: ______
+
+[Em qual momento do fluxo isso ocorre? Com que frequência?]
 
 ## Evidência
 
-[Há evidência de que este problema existe? Dados, feedback de usuários, ou pesquisa?]
+[Observação, entrevista, benchmark, métrica ou hipótese. Diferencie fato de suposição.]
 
-## Proposta
+## Prioridade proposta
 
-[Descreva a solução proposta em detalhes]
+- [ ] P0 — bloqueia segurança, integridade ou fluxo mínimo
+- [ ] P1 — necessário para o MVP após os gates P0
+- [ ] P2 — evolução depois de validar o núcleo
+- [ ] Fora do MVP por enquanto
 
-## Alternativas Consideradas
+Justificativa: [por que essa prioridade?]
 
-[Quais outras soluções foram pensadas? Por que foram rejeitadas?]
+## Proposta de solução
 
-## Regra de Negócio
+[Descreva o comportamento desejado sem pressupor tecnologia.]
 
-[Existe alguma regra de negócio ou regulatória relevante? CFN, LGPD, etc.]
+## Fluxo principal e exceções
 
-## Critério de Aceite
+1. [Ação do usuário]
+2. [Resposta esperada]
+3. [Estados vazio, erro, indisponibilidade, cancelamento e recuperação]
 
-- [ ] [Critério 1]
-- [ ] [Critério 2]
-- [ ] [Critério 3]
+## Alternativas consideradas
 
-## Risco
+[Uma mudança menor ou processo manual resolveria? Quais alternativas existem?]
 
-[Qual o risco se esta feature NÃO for implementada?]
+## Regras de negócio, clínica ou regulação
 
-- [ ] Baixo — melhoria incremental
-- [ ] Médio — afeta experiência mas não bloqueia
-- [ ] Alto — bloqueia funcionalidade existente ou requer trabalho futuro
+[Quais regras precisam de aprovação do nutricionista, técnico ou assessor competente? Não invente regra clínica.]
 
-## Segurança
+## Segurança e privacidade
 
-- [ ] Não há impacto de segurança
-- [ ] Há impacto de segurança (descreva abaixo)
+- [ ] Sem impacto identificado
+- [ ] Dados pessoais/sensíveis envolvidos
+- [ ] Nova permissão ou papel
+- [ ] Integração/suboperador
+- [ ] Exportação, compartilhamento ou retenção
+- [ ] Automação/IA envolvida
 
-**Descrição:**
-[Se aplicável, descreva considerações de segurança]
+[Finalidade, minimização, risco e controles necessários.]
 
-## Acessibilidade
+## Acessibilidade e experiência
 
-- [ ] Não há impacto de acessibilidade
-- [ ] Há impacto de acessibilidade (descreva abaixo)
+[Impacto em teclado, foco, contraste, leitores de tela, mobile e linguagem simples.]
 
-**Descrição:**
-[Se aplicável, descreva considerações de acessibilidade]
+## Critérios de aceite
 
-## Dependências
+- [ ] [Critério observável 1]
+- [ ] [Critério observável 2]
+- [ ] [Critério negativo/de segurança]
+- [ ] [Evidência necessária]
 
-[Esta feature depende de outra feature, integração ou decisão?]
+## Não escopo
 
-## Não-Escopo
+[O que explicitamente não será incluído?]
 
-[O que explicitamente NÃO está incluído nesta feature?]
+## Dependências e decisões abertas
+
+[Issues, ADRs, docs/48, fonte/licença, equipe e aprovações.]
+
+## Resultado esperado e métrica
+
+[Qual melhoria será observada e como medir sem confundir engajamento com resultado clínico?]
+
+**Regra:** propostas não autorizam implementação. A tarefa só fica pronta quando atender à Definition of Ready de docs/37.

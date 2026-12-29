@@ -27,6 +27,10 @@ Toda alteração passa por revisão humana antes de merge:
 - Regras clínicas exigem revisão do nutricionista
 - Segurança exige revisão de programador sênior ou especialista
 
+## Governança do repositório
+
+Aplicar o fluxo de branches, PRs, revisões e permissões documentado em docs/52. A existência de uma política escrita não prova que branch protection, status checks ou CODEOWNERS estejam configurados no GitHub; verificar a configuração antes de depender dela.
+
 ## Divisão de Tarefas por Módulo
 
 - Cada programador (humano ou Claude) foca em um domínio específico

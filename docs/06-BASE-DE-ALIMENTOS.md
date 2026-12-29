@@ -14,6 +14,10 @@ Cru, cozido, assado, drenado, com ou sem casca são registros distintos quando c
 
 Cada valor nutricional precisa ter fonte, identificador original, versão, data de acesso, base/unidade, transformação, qualidade e revisão. Se nutrientes de um registro vierem de fontes diferentes, manter a origem por nutriente.
 
+## Governança de licença por fonte
+
+Aplicar a matriz detalhada de docs/54 antes de baixar, copiar, armazenar, transformar, exibir ou distribuir qualquer conjunto de dados. Acesso livre no navegador não implica direito de replicação ou uso comercial. Em particular, não incorporar/espelhar a TBCA para uso comercial sem esclarecimento escrito dos coordenadores; usar TACO com a atribuição publicada pelo NEPA/UNICAMP; tratar FDC sob CC0 com chave/API protegida; e avaliar ODbL/DBCL e fotos CC BY-SA separadamente para Open Food Facts. Nenhum registro entra no catálogo publicável sem modalidade de uso aprovada.
+
 ## Fontes para avaliar
 
 ### TACO / NEPA-UNICAMP

@@ -11,6 +11,8 @@ Copie e use o prompt abaixo para iniciar Claude Code em modo de análise, sem mo
 ```
 Você é o Claude Code e está trabalhando no repositório NutriFlow (https://github.com/garrinchaps/nutri-flow).
 
+**Alvo desta auditoria:** branch docs/pre-claude-review-pack-20261229 (PR #39). Faça fetch e checkout explicitamente dessa branch antes de iniciar a leitura. A main pode ainda não conter os documentos 47–52 enquanto o PR estiver aberto. Registre o commit exato analisado. Se o PR já tiver sido mesclado e a branch removida, confirme que a main contém os documentos 47–52 antes de prosseguir.
+
 ## Modo Atual: ANÁLISE (sem modificar código)
 
 NÃO implemente, NÃO crie arquivos de código, NÃO modifique nada neste momento.
@@ -68,6 +70,14 @@ Leia integralmente, nesta ordem:
 - docs/44-PROTOCOLO-DE-COLABORACAO-CLAUDE-E-DESENVOLVEDORES.md
 - docs/45-PROMPT-DE-REVISAO-INDEPENDENTE-PARA-PROGRAMADOR.md
 - docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md (este arquivo)
+- docs/47-ESCOPO-DO-MVP-E-FATIAS-VERTICAIS.md
+- docs/48-REGISTRO-DE-DECISOES-ABERTAS.md
+- docs/49-MODELO-DE-AMEACAS-E-CASOS-DE-ABUSO.md
+- docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md
+- docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md
+- docs/52-GOVERNANCA-GITHUB-PROTECAO-E-COLABORACAO.md
+- docs/53-TRIAGEM-DO-BACKLOG-E-ALINHAMENTO-MVP.md
+- docs/54-MATRIZ-DE-LICENCAS-E-FONTES-ALIMENTARES.md
 
 ### Documentos de Governance
 - README.md
@@ -94,6 +104,8 @@ Analise o protótipo em: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe
 
 ## Passo 3: Produzir Análise
 
+Use o formato do documento 51 como estrutura obrigatória do parecer. Entregue veredito executivo, achados com IDs, evidências, severidade, estado de verificação, contradições, decisões pendentes, cortes do MVP, riscos, governança GitHub, fatias e primeiro PR proposto. Declare explicitamente o que não conseguiu verificar. Não repita a documentação: avalie e conteste suas premissas.
+
 ### 3.1 Inventário
 Liste tudo que existe no repositório:
 - Arquivos por diretório
@@ -114,7 +126,18 @@ Liste todas as decisões que ainda não foram tomadas:
 - Estratégia de deploy
 - Licença do código
 
-### 3.4 Gaps e Riscos
+### 3.4 Escopo do MVP e controle de complexidade
+Use docs/47 para:
+- validar se a primeira versão resolve um fluxo completo para consultório individual;
+- apontar funcionalidades que devem ser adiadas ou removidas do MVP;
+- comparar a ordem de fatias verticais com dependências reais;
+- indicar o que é essencial para o primeiro piloto e o que é expansão futura;
+- propor cortes adicionais quando reduzirem risco, custo ou tempo sem remover gates de segurança.
+
+### 3.5 Decisões em aberto
+Use docs/48 para identificar decisões ainda não aprovadas. Para cada uma, informe pergunta, impacto de não decidir, responsável competente, evidência necessária e opção reversível quando possível. Não invente respostas para questões clínicas ou jurídicas.
+
+### 3.6 Gaps e Riscos
 Identifique:
 - Requisitos sem especificação técnica
 - Especificações sem plano de teste
@@ -122,6 +145,21 @@ Identifique:
 - Dependências externas não verificadas
 - Riscos de segurança não mitigados
 - Riscos de compliance (LGPD, CFN)
+
+### 3.7 Modelo de ameaças
+Avalie docs/49 contra a arquitetura observada. Identifique ameaças ausentes, controles sem teste, fronteiras de confiança não definidas e cenários que bloqueiam dados reais. Transforme os riscos críticos em testes negativos concretos.
+
+### 3.8 Segurança clínica e cálculo
+Avalie docs/50 e docs/22, 38 e 39 em conjunto. Identifique falhas de unidade, base, preparo, rendimento, valores ausentes, arredondamento, versão de fonte, snapshot e substituição. Diga quais golden cases precisam ser criados/aprovados pelo nutricionista e quais dados/decisões ainda impedem um piloto.
+
+### 3.11 Licenças e fontes alimentares
+Avalie docs/54 contra docs/03, 06, 14, 38 e 48. Verifique cada afirmação nas páginas oficiais atuais e diferencie acesso online, API, cache, cópia local, uso em cálculo, exibição ao paciente, incorporação comercial e redistribuição. Confirme especialmente as condições da TACO/NEPA, TBCA, USDA FoodData Central e Open Food Facts. Não dê parecer jurídico nem marque licença como aprovada; indique que operações estão bloqueadas até autorização escrita ou análise competente. Não inicie ingestão nem altere dados.
+
+### 3.10 Triagem do backlog
+Use docs/53 para avaliar o alinhamento entre o backlog atual e o MVP. Inspecione as Issues abertas #1–#38 e compare os corpos, critérios de aceite, dependências e histórico com a triagem proposta. Identifique itens duplicados, parcialmente sobrepostos, dependências e prioridades que você alteraria, justificando por evidência. Não altere Issues, labels, milestones ou estados durante a auditoria.
+
+### 3.9 Governança GitHub e colaboração
+Avalie docs/52 e o estado efetivo do repositório: branch padrão, branch protection/rulesets, exigência de PR, revisões, workflows, status checks, CODEOWNERS, permissões do GitHub Actions, secrets e acesso do programador humano. Marque cada item como CONFIGURADO, NÃO CONFIGURADO, NÃO VERIFICADO, BLOQUEADO ou NÃO APLICÁVEL. Não alegue que main está protegida sem verificar a configuração real.
 
 ## Passo 4: Comparar com Programador Humano
 
@@ -170,6 +208,8 @@ Organize o trabalho em fatias verticais (cada uma entrega valor testável):
 - Montagem guiada
 
 ... (continue para cada módulo)
+
+Antes de definir o primeiro PR, compare o trabalho proposto com as fatias de docs/47 e identifique qual gate de docs/47, 49 ou 50 será atendido e o que explicitamente ficará fora do escopo.
 
 ### 5.2 Primeiro PR Sugerido
 Descreva o primeiro PR concreto:

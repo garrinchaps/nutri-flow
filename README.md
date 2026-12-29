@@ -41,7 +41,7 @@ O objetivo não é copiar o Avanutri nem qualquer concorrente. O benchmark é fu
 - **Governança:** [GOVERNANCE.md](GOVERNANCE.md)
 - **Segurança:** [SECURITY.md](SECURITY.md)
 - **Decisão de licença:** [LICENSE-DECISION.md](LICENSE-DECISION.md)
-- **Documentação numerada (00–46):** [docs/](docs/)
+- **Documentação numerada (00–54):** [docs/](docs/)
 - **Template ADR:** [docs/adr/0000-template.md](docs/adr/0000-template.md)
 - **Issues e backlog:** [GitHub Issues](https://github.com/garrinchaps/nutri-flow/issues)
 - **Protótipo conceitual:** [Figma — NutriFlow](https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe)
@@ -64,6 +64,14 @@ O objetivo não é copiar o Avanutri nem qualquer concorrente. O benchmark é fu
 | [44 — Colaboração](docs/44-PROTOCOLO-DE-COLABORACAO-CLAUDE-E-DESENVOLVEDORES.md) | Trabalho entre Claude e humanos |
 | [45 — Revisão independente](docs/45-PROMPT-DE-REVISAO-INDEPENDENTE-PARA-PROGRAMADOR.md) | Auditoria do programador humano |
 | [46 — Arranque do Claude](docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md) | Primeira análise sem alterar código |
+| [47 — Escopo do MVP](docs/47-ESCOPO-DO-MVP-E-FATIAS-VERTICAIS.md) | Prioridades, cortes e fatias verticais |
+| [48 — Decisões abertas](docs/48-REGISTRO-DE-DECISOES-ABERTAS.md) | Perguntas e evidências antes de decidir |
+| [49 — Modelo de ameaças](docs/49-MODELO-DE-AMEACAS-E-CASOS-DE-ABUSO.md) | Cenários de ataque e testes negativos |
+| [50 — Segurança clínica](docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md) | Falhas de cálculo, golden cases e gates clínicos |
+| [51 — Parecer de auditoria](docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md) | Formato padronizado dos pareceres Claude/humano |
+| [52 — Governança GitHub](docs/52-GOVERNANCA-GITHUB-PROTECAO-E-COLABORACAO.md) | Proteção da main, colaboração, CI e releases |
+| [53 — Triagem do backlog](docs/53-TRIAGEM-DO-BACKLOG-E-ALINHAMENTO-MVP.md) | Mapeamento proposto das Issues para o MVP |
+| [54 — Licenças e fontes alimentares](docs/54-MATRIZ-DE-LICENCAS-E-FONTES-ALIMENTARES.md) | Condições de uso das bases de composição alimentar |
 
 ## Colaboração
 
@@ -83,12 +91,12 @@ O repositório está público, mas uma licença de código ainda não foi escolh
 
 ## Próxima etapa
 
-1. Claude realiza a análise do documento 46, sem alterar arquivos.
-2. O programador humano realiza a revisão independente do documento 45.
-3. As análises são comparadas e divergências são registradas.
-4. O nutricionista valida fluxos e regras clínicas.
-5. A equipe aprova stack, arquitetura, orçamento e primeiro PR.
-6. A implementação começa por fatias verticais testáveis, em branches e Pull Requests.
+1. Revisar o [PR #39](https://github.com/garrinchaps/nutri-flow/pull/39), que contém o pacote atualizado de documentos 47–52. Ele está em rascunho e ainda não foi mesclado.
+2. Para a auditoria, usar a [branch de preparação](https://github.com/garrinchaps/nutri-flow/tree/docs/pre-claude-review-pack-20261229), não assumir que a main já contém os novos documentos.
+3. Claude executa o [prompt 46 nesta branch](https://github.com/garrinchaps/nutri-flow/blob/docs/pre-claude-review-pack-20261229/docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md), sem alterar arquivos.
+4. O programador humano executa o [prompt 45 nesta branch](https://github.com/garrinchaps/nutri-flow/blob/docs/pre-claude-review-pack-20261229/docs/45-PROMPT-DE-REVISAO-INDEPENDENTE-PARA-PROGRAMADOR.md).
+5. As análises são comparadas; o nutricionista valida os fluxos e as regras clínicas.
+6. Só então a equipe decide stack, arquitetura, orçamento, primeiro PR e início da implementação.
 
 ## Aviso
 

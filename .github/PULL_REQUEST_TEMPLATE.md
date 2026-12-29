@@ -1,112 +1,144 @@
 ## Descrição
 
-[Descreva brevemente o que este PR faz]
+[O que este PR muda e qual problema resolve?]
 
-## Issue Relacionada
+## Issue relacionada
 
-Fixes #[número]
+Closes #[número] / Relates to #[número]
 
-## Tipo de Mudança
+## Estado do PR
 
-- [ ] 🐛 Bug fix (correção não-breaking)
-- [ ] ✨ Nova funcionalidade (adição não-breaking)
-- [ ] 💥 Breaking change (correção ou funcionalidade que causa break)
-- [ ] 📝 Atualização de documentação
-- [ ] 🔧 Refatoração (sem mudança funcional)
-- [ ] ⚡ Melhoria de performance
-- [ ] 🧪 Adição ou correção de testes
-- [ ] 🔒 Correção de segurança
-- [ ] 🗃️ Migration de banco de dados
+- [ ] Draft — proposta ainda em revisão
+- [ ] Ready for review — critérios e evidências prontos
 
-## Escopo
+## Tipo de mudança
 
-[Descreva qual domínio/módulo é afetado]
-
-- [ ] Identity / Access
-- [ ] Practice / Patient
-- [ ] Intake / Assessment
-- [ ] Food Catalog / Provenance
-- [ ] Diet Planning
-- [ ] Substitutions
-- [ ] Recipes / Shopping
-- [ ] Reports / Export
-- [ ] Messaging / Notifications
-- [ ] Audit / Jobs
-- [ ] Infraestrutura / Shared
+- [ ] Correção
+- [ ] Nova funcionalidade
+- [ ] Mudança clínica ou de cálculo
+- [ ] Dados/fontes/licenças
+- [ ] Segurança/privacidade
+- [ ] Infraestrutura/CI
 - [ ] Documentação
+- [ ] Refatoração
+- [ ] Migração de banco
 
-## Arquivos Alterados
+## Prioridade e escopo
 
-[Liste os principais arquivos alterados ou criados]
+- **Fase:** [P0 / P1 / P2 / fora do MVP / documentação]
+- **Usuário afetado:** [nutricionista / paciente / administrador / equipe]
+- **Resultado observável:** [o que a pessoa consegue fazer melhor após o PR]
 
-## Design / UI
+### Incluído
 
-[Se houver mudança visual, descreva ou anexe screenshots]
+[Lista objetiva]
 
-- [ ] Não há mudança de UI
-- [ ] Mudança de UI aprovada no Figma
-- [ ] Screenshots anexados
+### Fora do escopo
 
-## Migrações de Banco
+[O que não será feito neste PR]
 
-- [ ] Não há migração de banco
-- [ ] Migração criada e testada
-- [ ] Migração tem rollback testado
-- [ ] Dados existentes migrados (se necessário)
+## Arquivos e decisões
+
+- **Arquivos principais:** [liste]
+- **ADR:** [número/link ou "não se aplica"]
+- **Decisões abertas:** [IDs de docs/48 ou "nenhuma"]
+- **Documentos atualizados:** [liste]
+
+## UX / Interface
+
+- [ ] Sem mudança de interface
+- [ ] Fluxo revisado no Figma
+- [ ] Estados vazio, carregando, erro e sucesso considerados
+- [ ] Teclado, foco, contraste, leitores de tela e responsividade considerados
+- [ ] Screenshots apenas com dados sintéticos
+
+## Dados, catálogo e cálculos
+
+- [ ] Não se aplica
+- [ ] Fonte/licença/versão revisadas
+- [ ] Unidades e base conferidas
+- [ ] Null/ausência preservados como desconhecidos
+- [ ] Conversões/rendimento/preparo justificados
+- [ ] Golden cases atualizados e aprovados quando aplicável
+- [ ] Snapshots/versionamento preservados
 
 ## Segurança
 
-- [ ] Não há impacto de segurança
-- [ ] RLS verificado (se aplicável)
-- [ ] Autorização verificada (se aplicável)
-- [ ] Sem segredos no código
-- [ ] Sem PII em logs
-- [ ] Input sanitizado
+- [ ] Não há impacto identificado
+- [ ] Autorização server-side revisada
+- [ ] Isolamento horizontal/vertical testado
+- [ ] RLS ou controle equivalente validado quando aplicável
+- [ ] Arquivos, links, exportações e sessões verificados quando aplicável
+- [ ] Sem secrets ou credenciais no diff
+- [ ] Logs e telemetria sem dados pessoais/sensíveis
+- [ ] Dependências/Actions revisadas quando aplicável
 
-## Privacidade / LGPD
+Descrever impacto, evidência e risco residual: [preencher]
 
-- [ ] Não há impacto em privacidade
-- [ ] Dados pessoais tratados corretamente
-- [ ] Sem dados reais de pacientes em código/fixtures
-- [ ] Retenção/exclusão verificada
+## Privacidade e LGPD
 
-## Risco Clínico
+- [ ] Não há impacto identificado
+- [ ] Finalidade e minimização avaliadas
+- [ ] Retenção, exclusão e direitos considerados
+- [ ] Suboperadores/integrações avaliados
+- [ ] Nenhum dado real de paciente em código, fixture, Issue, PR, log ou screenshot
 
-- [ ] Não há risco clínico
-- [ ] Mudança clínica revisada por profissional
-- [ ] Cálculos nutricionais validados
-- [ ] Regras CFN respeitadas
+## Risco clínico e revisão
 
-## Testes Executados
+- [ ] Não há impacto clínico identificado
+- [ ] Mudança revisada pelo nutricionista responsável
+- [ ] Cálculos e equivalências validados
+- [ ] Regras profissionais/regulatórias aplicáveis revisadas
+- [ ] Publicação continua exigindo aprovação humana
 
-- [ ] Testes unitários: PASSOU / FALHOU / NÃO EXECUTADO
-- [ ] Testes de integração: PASSOU / FALHOU / NÃO EXECUTADO
-- [ ] Testes E2E: PASSOU / FALHOU / NÃO EXECUTADO
-- [ ] Testes de segurança: PASSOU / FALHOU / NÃO EXECUTADO
+**Revisor clínico / evidência:** [nome, decisão, data ou "não se aplica"]
 
-## Testes NÃO Executados
+## Testes executados
 
-[Liste testes que não foram executados e por quê]
+Para cada tipo, informar resultado e comando/ambiente quando aplicável:
+
+- Unitários: [PASSOU / FALHOU / NÃO EXECUTADO / BLOQUEADO]
+- Integração: [PASSOU / FALHOU / NÃO EXECUTADO / BLOQUEADO]
+- E2E: [PASSOU / FALHOU / NÃO EXECUTADO / BLOQUEADO]
+- Segurança/autorização: [PASSOU / FALHOU / NÃO EXECUTADO / BLOQUEADO]
+- Migração/restore: [PASSOU / FALHOU / NÃO EXECUTADO / BLOQUEADO / NÃO SE APLICA]
+- Acessibilidade/regressão visual: [PASSOU / FALHOU / NÃO EXECUTADO / BLOQUEADO / NÃO SE APLICA]
+
+### Testes não executados ou bloqueados
+
+[O que faltou, por quê, risco resultante e como será resolvido.]
 
 ## Evidências
 
-[Anexe logs, screenshots, resultados de testes ou outros comprovantes]
+[Logs sanitizados, resultados, screenshots sintéticos, métricas, arquivos ou links.]
 
-## Rollback
+## Rollback e recuperação
 
-[Descreva como reverter esta mudança se necessário]
+[Como reverter, riscos de migração e como recuperar dados.]
 
-- [ ] Rollback possível sem perda de dados
-- [ ] Rollback testado
-- [ ] Rollback documentado
+- [ ] Rollback descrito
+- [ ] Rollback testado quando aplicável
+- [ ] Backup/restore avaliado quando aplicável
 
-## Checklist Final
+## Revisores necessários
 
-- [ ] Código segue as diretrizes do projeto (docs/43)
-- [ ] Testes passam localmente
-- [ ] Sem dados sensíveis ou segredos committed
-- [ ] Documentação atualizada
-- [ ] PR é pequeno e revisável
-- [ ] ADR criado se houve decisão arquitetural
-- [ ] Issue atualizada
-- [ ] Revisão humana solicitada
+- [ ] Produto
+- [ ] Nutricionista
+- [ ] Programador responsável
+- [ ] Segurança/privacidade
+- [ ] Dados/licenciamento
+- [ ] Acessibilidade
+- [ ] Não se aplica (justificar)
+
+## Checklist final
+
+- [ ] Escopo pequeno e vinculado a uma Issue
+- [ ] Critérios de aceite demonstrados
+- [ ] Resultado dos testes declarado honestamente
+- [ ] Sem dados reais ou secrets
+- [ ] Documentação/Issue atualizadas
+- [ ] ADR criado quando necessário
+- [ ] Aprovações adequadas solicitadas
+- [ ] Branch main não foi alterada diretamente
+
+Consulte docs/37, docs/43, docs/49, docs/50, docs/51 e docs/52.
