@@ -41,7 +41,7 @@ O objetivo não é copiar o Avanutri nem qualquer concorrente. O benchmark é fu
 - **Governança:** [GOVERNANCE.md](GOVERNANCE.md)
 - **Segurança:** [SECURITY.md](SECURITY.md)
 - **Decisão de licença:** [LICENSE-DECISION.md](LICENSE-DECISION.md)
-- **Documentação numerada (00–46):** [docs/](docs/)
+- **Documentação numerada (00–50):** [docs/](docs/)
 - **Template ADR:** [docs/adr/0000-template.md](docs/adr/0000-template.md)
 - **Issues e backlog:** [GitHub Issues](https://github.com/garrinchaps/nutri-flow/issues)
 - **Protótipo conceitual:** [Figma — NutriFlow](https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe)
@@ -62,6 +62,10 @@ O objetivo não é copiar o Avanutri nem qualquer concorrente. O benchmark é fu
 | [33 — Regras profissionais](docs/33-REGULACAO-PROFISSIONAL-CFN-856-2026.md) | Requisitos éticos e profissionais |
 | [43 — Guia técnico](docs/43-GUIA-TECNICO-PARA-DESENVOLVEDORES.md) | Orientação arquitetural flexível |
 | [44 — Colaboração](docs/44-PROTOCOLO-DE-COLABORACAO-CLAUDE-E-DESENVOLVEDORES.md) | Trabalho entre Claude e humanos |
+| [47 — Escopo do MVP](docs/47-ESCOPO-DO-MVP-E-FATIAS-VERTICAIS.md) | Prioridades, cortes e fatias verticais |
+| [48 — Decisões abertas](docs/48-REGISTRO-DE-DECISOES-ABERTAS.md) | Perguntas e evidências antes de decidir |
+| [49 — Modelo de ameaças](docs/49-MODELO-DE-AMEACAS-E-CASOS-DE-ABUSO.md) | Cenários de ataque e testes negativos |
+| [50 — Segurança clínica](docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md) | Falhas de cálculo, golden cases e gates clínicos |
 | [45 — Revisão independente](docs/45-PROMPT-DE-REVISAO-INDEPENDENTE-PARA-PROGRAMADOR.md) | Auditoria do programador humano |
 | [46 — Arranque do Claude](docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md) | Primeira análise sem alterar código |
 
