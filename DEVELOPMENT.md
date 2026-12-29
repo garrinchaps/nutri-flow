@@ -42,7 +42,7 @@ cd nutri-flow
 ### 3. Análise Inicial
 
 Antes de escrever qualquer código:
-- Leia toda a documentação em `docs/` (00-52), priorizando 47–52 para escopo, decisões, ameaças, segurança clínica, parecer e governança GitHub
+- Leia toda a documentação em `docs/` (00-53), priorizando 47–53 para escopo, decisões, ameaças, segurança clínica, parecer, governança GitHub e triagem do backlog
 - Leia `CLAUDE.md`, `AGENTS.md` e `DEVELOPMENT.md`
 - Leia `SECURITY.md`, `CONTRIBUTING.md` e `GOVERNANCE.md`
 - Analise o protótipo Figma
@@ -144,6 +144,7 @@ Ordem recomendada de leitura:
 20. `docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md` — Segurança clínica e cálculos
 21. `docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md` — Modelo de parecer de auditoria
 22. `docs/52-GOVERNANCA-GITHUB-PROTECAO-E-COLABORACAO.md` — Governança GitHub e proteção da main
+23. `docs/53-TRIAGEM-DO-BACKLOG-E-ALINHAMENTO-MVP.md` — Triagem proposta das Issues
 
 ## Checklist de Setup (preencher quando stack for decidida)
 
