@@ -21,7 +21,7 @@ Antes de qualquer alteração, leia obrigatoriamente:
 6. `CONTRIBUTING.md` — como contribuir
 7. `GOVERNANCE.md` — governança do projeto
 8. `LICENSE-DECISION.md` — decisão de licença
-9. `docs/00` a `docs/52` — documentação completa do projeto
+9. `docs/00` a `docs/53` — documentação completa do projeto
 10. Protótipo Figma: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe
 
 ## Regra 2: Branch Própria
@@ -46,6 +46,7 @@ Antes de qualquer alteração, leia obrigatoriamente:
 - Documentos 47–50 são propostas e protocolos de revisão, não decisões aprovadas automaticamente
 - O documento 51 padroniza pareceres; não transforma avaliações de agentes em aprovação
 - O documento 52 define a política proposta de branch/PR; não presumir que proteções do GitHub estejam ativas
+- O documento 53 apresenta triagem do backlog apenas como proposta, sem autorização para alterar Issues
 - Documentos de requisitos e princípios inegociáveis não podem ser alterados unilateralmente
 
 ## Regra 5: Null vs Zero
