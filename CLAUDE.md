@@ -30,6 +30,10 @@ Figma: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe. O arquivo contém tr
 
 Leia também integralmente docs/33 a docs/37 antes de iniciar qualquer módulo, em especial as regras CFN, agenda, permissões, notificações e rastreabilidade.
 
+## Documentação de dados e expansão
+
+Leia integralmente docs/38 a docs/42 antes de trabalhar em dados nutricionais, calculadoras, integrações, multi-tenancy ou captura por rótulo/código de barras.
+
 ## Regras de produto
 
 - Público inicial: um nutricionista autônomo e seus pacientes.
