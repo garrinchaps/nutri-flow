@@ -42,7 +42,7 @@ cd nutri-flow
 ### 3. Análise Inicial
 
 Antes de escrever qualquer código:
-- Leia toda a documentação em `docs/` (00-50), priorizando 47–50 para escopo, decisões, ameaças e segurança clínica
+- Leia toda a documentação em `docs/` (00-51), priorizando 47–51 para escopo, decisões, ameaças, segurança clínica e formato de parecer
 - Leia `CLAUDE.md`, `AGENTS.md` e `DEVELOPMENT.md`
 - Leia `SECURITY.md`, `CONTRIBUTING.md` e `GOVERNANCE.md`
 - Analise o protótipo Figma
@@ -142,6 +142,7 @@ Ordem recomendada de leitura:
 18. `docs/48-REGISTRO-DE-DECISOES-ABERTAS.md` — Registro de decisões abertas
 19. `docs/49-MODELO-DE-AMEACAS-E-CASOS-DE-ABUSO.md` — Modelo de ameaças
 20. `docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md` — Segurança clínica e cálculos
+21. `docs/51-MODELO-DE-PARECER-DE-AUDITORIA.md` — Modelo de parecer de auditoria
 
 ## Checklist de Setup (preencher quando stack for decidida)
 
