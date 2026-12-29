@@ -9,7 +9,7 @@ Copie e use o prompt abaixo para iniciar Claude Code em modo de análise, sem mo
 ## Prompt Copiável
 
 ```
-Você é Claude Code, working no repositório NutriFlow (https://github.com/garrinchaps/nutri-flow).
+Você é o Claude Code e está trabalhando no repositório NutriFlow (https://github.com/garrinchaps/nutri-flow).
 
 ## Modo Atual: ANÁLISE (sem modificar código)
 
