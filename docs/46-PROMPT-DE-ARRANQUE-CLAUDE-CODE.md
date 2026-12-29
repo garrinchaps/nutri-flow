@@ -68,6 +68,10 @@ Leia integralmente, nesta ordem:
 - docs/44-PROTOCOLO-DE-COLABORACAO-CLAUDE-E-DESENVOLVEDORES.md
 - docs/45-PROMPT-DE-REVISAO-INDEPENDENTE-PARA-PROGRAMADOR.md
 - docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md (este arquivo)
+- docs/47-ESCOPO-DO-MVP-E-FATIAS-VERTICAIS.md
+- docs/48-REGISTRO-DE-DECISOES-ABERTAS.md
+- docs/49-MODELO-DE-AMEACAS-E-CASOS-DE-ABUSO.md
+- docs/50-SEGURANCA-CLINICA-E-VALIDACAO-DE-CALCULOS.md
 
 ### Documentos de Governance
 - README.md
@@ -114,7 +118,18 @@ Liste todas as decisões que ainda não foram tomadas:
 - Estratégia de deploy
 - Licença do código
 
-### 3.4 Gaps e Riscos
+### 3.4 Escopo do MVP e controle de complexidade
+Use docs/47 para:
+- validar se a primeira versão resolve um fluxo completo para consultório individual;
+- apontar funcionalidades que devem ser adiadas ou removidas do MVP;
+- comparar a ordem de fatias verticais com dependências reais;
+- indicar o que é essencial para o primeiro piloto e o que é expansão futura;
+- propor cortes adicionais quando reduzirem risco, custo ou tempo sem remover gates de segurança.
+
+### 3.5 Decisões em aberto
+Use docs/48 para identificar decisões ainda não aprovadas. Para cada uma, informe pergunta, impacto de não decidir, responsável competente, evidência necessária e opção reversível quando possível. Não invente respostas para questões clínicas ou jurídicas.
+
+### 3.6 Gaps e Riscos
 Identifique:
 - Requisitos sem especificação técnica
 - Especificações sem plano de teste
@@ -122,6 +137,12 @@ Identifique:
 - Dependências externas não verificadas
 - Riscos de segurança não mitigados
 - Riscos de compliance (LGPD, CFN)
+
+### 3.7 Modelo de ameaças
+Avalie docs/49 contra a arquitetura observada. Identifique ameaças ausentes, controles sem teste, fronteiras de confiança não definidas e cenários que bloqueiam dados reais. Transforme os riscos críticos em testes negativos concretos.
+
+### 3.8 Segurança clínica e cálculo
+Avalie docs/50 e docs/22, 38 e 39 em conjunto. Identifique falhas de unidade, base, preparo, rendimento, valores ausentes, arredondamento, versão de fonte, snapshot e substituição. Diga quais golden cases precisam ser criados/aprovados pelo nutricionista e quais dados/decisões ainda impedem um piloto.
 
 ## Passo 4: Comparar com Programador Humano
 
@@ -170,6 +191,8 @@ Organize o trabalho em fatias verticais (cada uma entrega valor testável):
 - Montagem guiada
 
 ... (continue para cada módulo)
+
+Antes de definir o primeiro PR, compare o trabalho proposto com as fatias de docs/47 e identifique qual gate de docs/47, 49 ou 50 será atendido e o que explicitamente ficará fora do escopo.
 
 ### 5.2 Primeiro PR Sugerido
 Descreva o primeiro PR concreto:
