@@ -11,6 +11,8 @@ Copie e use o prompt abaixo para iniciar Claude Code em modo de análise, sem mo
 ```
 Você é o Claude Code e está trabalhando no repositório NutriFlow (https://github.com/garrinchaps/nutri-flow).
 
+**Alvo desta auditoria:** branch docs/pre-claude-review-pack-20261229 (PR #39). Faça fetch e checkout explicitamente dessa branch antes de iniciar a leitura. A main pode ainda não conter os documentos 47–52 enquanto o PR estiver aberto. Registre o commit exato analisado. Se o PR já tiver sido mesclado e a branch removida, confirme que a main contém os documentos 47–52 antes de prosseguir.
+
 ## Modo Atual: ANÁLISE (sem modificar código)
 
 NÃO implemente, NÃO crie arquivos de código, NÃO modifique nada neste momento.
