@@ -220,7 +220,7 @@ src/
 
 ## Acessibilidade
 
-- WCAG 2.1 nível AA como meta
+- WCAG 2.2 nível AA como meta
 - Testes com leitores de tela
 - Contraste adequado (4.5:1 para texto normal)
 - Navegação por teclado completa
