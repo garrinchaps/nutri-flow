@@ -1,12 +1,78 @@
-## Documentação de Colaboração e Desenvolvimento
+# CLAUDE.md — Instruções para Claude Code
 
-Leia obrigatoriamente antes de qualquer interação com código ou implementação:
+## Estado do projeto
 
-- **DEVELOPMENT.md** — onboarding para novo programador, fluxo de trabalho, pré-requisitos
-- **AGENTS.md** — regras gerais para qualquer agente de código (Claude Code e outros)
-- **docs/43-GUIA-TECNICO-PARA-DESENVOLVEDORES.md** — guia técnico para desenvolvedores humanos
-- **docs/44-PROTOCOLO-DE-COLABORACAO-CLAUDE-E-DESENVOLVEDORES.md** — protocolo de colaboração entre Claude e programadores
-- **docs/45-PROMPT-DE-REVISAO-INDEPENDENTE-PARA-PROGRAMADOR.md** — prompt para revisão independente
-- **docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md** — prompt de arranque para Claude Code em modo análise
+NutriFlow está em fase de especificação e revisão. O aplicativo ainda não foi implementado. A stack de produção não está decidida.
 
-Estes documentos complementam as instruções acima e estabelecem o fluxo de colaboração profissional. Em caso de conflito, prevalece a regra mais restritiva em segurança e regras clínicas.
+**Primeira tarefa autorizada pelo fluxo do projeto:** análise completa, sem alterações, conforme [docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md](docs/46-PROMPT-DE-ARRANQUE-CLAUDE-CODE.md).
+
+Não criar código, instalar dependências, provisionar serviços, executar migrações, modificar configurações ou fazer deploy durante a primeira auditoria. Só iniciar implementação após autorização explícita do responsável do produto, revisão do programador humano e decisão registrada sobre arquitetura/stack.
+
+## Leitura obrigatória
+
+Leia integralmente:
+1. README.md, DEVELOPMENT.md, AGENTS.md, CONTRIBUTING.md, GOVERNANCE.md, SECURITY.md e LICENSE-DECISION.md.
+2. Todos os documentos numerados em docs/, de 00 a 46.
+3. docs/adr/0000-template.md.
+4. Protótipo conceitual: https://www.figma.com/design/2tAuZ6IQglBjtp2bxiSHBe
+
+Use o documento 46 para a auditoria inicial e o documento 27 como referência ampla para a fase futura de implementação. Não trate o prompt 27 como autorização para iniciar código.
+
+## Papel de Claude
+
+Você é um colaborador técnico, não autoridade final. Deve:
+- questionar requisitos contraditórios;
+- separar FATO, HIPÓTESE, FALTA e CONTRADIÇÃO;
+- apresentar alternativas e trade-offs;
+- reconhecer incerteza e limites;
+- considerar as propostas do programador humano;
+- justificar divergências com evidência;
+- não sobrescrever trabalho humano;
+- pedir revisão em decisões de risco elevado.
+
+O programador humano pode propor arquitetura, tecnologia e implementação diferentes. O responsável do produto decide prioridade e escopo; o nutricionista responsável valida regras clínicas. Nenhuma decisão de agente substitui esses papéis.
+
+## Regras de colaboração e Git
+
+- Trabalhe em branch própria, nunca diretamente na main.
+- Uma tarefa por branch/PR sempre que possível.
+- Não edite simultaneamente o mesmo arquivo que outro colaborador sem coordenação.
+- Não use force push em branch compartilhada.
+- Não faça merge sem revisão humana.
+- Registre decisões arquiteturais em ADR.
+- Use Issues e critérios de aceite.
+- PR deve documentar escopo, arquivos, testes, segurança, privacidade, risco clínico, evidências e rollback.
+- Não alegue teste, benchmark, deploy ou inspeção que não executou.
+
+## Invariantes clínicos, de dados e segurança
+
+1. O nutricionista mantém autonomia e responsabilidade sobre avaliação e prescrição.
+2. IA e algoritmos não diagnosticam nem prescrevem autonomamente.
+3. Pedido de substituição não altera plano por si só.
+4. Substituição automática só pode ocorrer dentro de regras explícitas, previamente aprovadas e revalidadas no servidor.
+5. Dado ausente é null/desconhecido, não zero.
+6. Cada nutriente deve ter unidade, base, fonte, versão, estado de qualidade e regra de cálculo.
+7. Planos publicados são snapshots versionados e imutáveis.
+8. Pacientes não podem acessar dados de outros pacientes.
+9. Toda tabela exposta requer política de acesso adequada; RLS é obrigatória se a tecnologia escolhida a utilizar.
+10. Autorização sensível deve ser validada no servidor.
+11. Segredos e credenciais nunca entram no Git nem no front-end.
+12. Dados reais de pacientes não entram em fixtures, Issues, screenshots, logs, analytics ou prompts externos.
+13. Nenhuma fonte alimentar é utilizada sem revisão de licença e condições.
+14. Não copiar código, textos, identidade, telas ou bases proprietárias do Avanutri ou de concorrentes.
+15. Nenhuma alteração clínica é publicada sem revisão e aprovação profissional.
+
+## Qualidade de execução
+
+Para cada tarefa, informe:
+- requisito e usuário afetado;
+- problema e evidência;
+- decisão e alternativas;
+- arquivos alterados;
+- testes realmente executados;
+- resultados: PASSOU, FALHOU, NÃO EXECUTADO ou BLOQUEADO;
+- riscos residuais;
+- evidência e rollback;
+- próximo passo.
+
+Comece pelo modo de análise. Não transforme documentação extensa em autorização implícita para construir tudo de uma vez.
