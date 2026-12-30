@@ -6,7 +6,7 @@
 
 A Resolução CFN nº 856, de 25 de abril de 2026, aprovou o Código de Ética e Conduta da(o) Nutricionista. Foi publicada no Diário Oficial da União em 28/04/2026, edição 78, seção 1, página 178. Seu artigo 117 prevê vigência após 90 dias da publicação.
 
-> **VIGÊNCIA A CONFIRMAR (30/12/2026).** Uma transcrição em fonte secundária (https://www.legisweb.com.br/legislacao/?id=498532) indica ato de 20/07/2026 que prorroga a vacância por 180 dias, para vigorar em **23/01/2027**, e revoga o art. 117. O texto oficial no DOU/SisNormas ainda não foi conferido. Até a confirmação, não tratar esta Resolução como vigente; verificar também qual código se aplica nesse intervalo.
+> **AINDA NÃO VIGENTE (conferido no SisNormas/CFN em 30/12/2026).** A Resolução CFN nº 858, de 20/07/2026 (DOU nº 138, de 24/07/2026, seção 1, p. 156; https://sisnormas.cfn.org.br/viewPage.html?id=858), prorrogou a vacância por 180 dias a contar de 27/07/2026: a Resolução nº 856 **passa a viger em 23/01/2027**. A 858 também revogou o art. 117 citado acima. Até lá, vale a Resolução CFN nº 599/2018, com suas alterações (https://sisnormas.cfn.org.br/viewPage.html?id=599), cuja revogação está programada pelo art. 116 da nº 856. Como houve reabertura de consulta pública, reler o texto da nº 856 antes de 23/01/2027 para verificar alterações.
 
 Fonte oficial certificada: https://www.in.gov.br/en/web/dou/-/resolucao-cfn-n-856-de-25-de-abril-de-2026-702049681
 
