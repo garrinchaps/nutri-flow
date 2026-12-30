@@ -237,7 +237,7 @@ SOMENTE após a stack ser decidida e documentada:
 - Mudança clínica nunca é publicada sem revisão profissional
 - Substituição automática somente quando previamente liberada
 - Todo nutriente tem unidade, fonte, versão, status e regra de cálculo
-- RLS obrigatório em todas as tabelas expostas
+- Isolamento de acesso aplicado no servidor e provado por testes negativos; RLS obrigatória em todas as tabelas expostas se a tecnologia escolhida a utilizar
 - Segredos nunca no repositório
 - Autorização server-side em ações sensíveis
 - Não copiar código ou dados do Avanutri

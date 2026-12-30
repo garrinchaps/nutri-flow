@@ -5,7 +5,10 @@ Este documento aplica-se a **qualquer agente de código** (IA ou humano) que tra
 ## Regra 0: Não Assumir Autoridade
 
 - Nenhum agente é autoridade final sobre decisões do projeto
-- O programador humano (nutricionista/dono do projeto) tem a palavra final
+- O responsável do produto decide prioridade e escopo
+- O nutricionista responsável valida as regras clínicas
+- O programador humano decide as questões técnicas e pode propor arquitetura diferente
+- Uma mesma pessoa pode acumular papéis, mas cada aprovação deve indicar em qual papel foi dada
 - Sugestões de agentes são **propostas**, não **mandatos**
 - Discordar de uma decisão de agente é sempre permitido
 
@@ -94,7 +97,7 @@ Estas regras **nunca** podem ser violadas por nenhum agente:
 4. Mudança clínica nunca é publicada sem revisão profissional
 5. Substituição automática somente quando previamente liberada
 6. Todo nutriente tem unidade, fonte, versão, status e regra de cálculo
-7. RLS obrigatório em todas as tabelas expostas
+7. Isolamento de acesso aplicado no servidor e provado por testes negativos; RLS obrigatória em todas as tabelas expostas se a tecnologia escolhida a utilizar
 8. Segredos nunca no repositório
 9. Autorização server-side em ações sensíveis
 10. Não copiar código, textos, telas, marca ou dados do Avanutri

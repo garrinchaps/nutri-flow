@@ -34,8 +34,6 @@ Nunca inferir aprovação a partir de um comentário, conversa informal, escolha
 | DEC-02 | Papel das partes na LGPD (controlador, operador, suboperadores) | ABERTA | Controlador do tratamento + assessoria competente | Mapa real de fluxos, contratos e finalidades |
 | DEC-03 | Hipóteses legais por finalidade | ABERTA | Controlador + assessoria competente | Inventário de dados e finalidade por operação |
 | DEC-04 | Fontes alimentares e direitos de uso | ABERTA | Responsável de dados + revisão jurídica quando necessário | Licença/termos, permissão comercial, redistribuição, cache e atribuição |
-
-**Evidência complementar para DEC-04:** usar docs/54 como triagem das fontes. Em particular, manter TBCA bloqueada para cópia/embutimento comercial até esclarecimento escrito; guardar a orientação NEPA/UNICAMP para TACO; confirmar dataType/versão na FDC; e avaliar obrigações ODbL/DBCL e licença de imagens da Open Food Facts. A matriz é documental e não substitui avaliação jurídica.
 | DEC-05 | Responsável clínico e processo de aprovação | ABERTA | Responsável do produto + nutricionista | Nomeação, escopo de revisão, evidências e substituto |
 | DEC-06 | Política de dados de menores e representantes | ABERTA | Responsável clínico + privacidade/jurídico | Cenários de uso, representação, permissões e retenção |
 | DEC-07 | Regras de cálculo e catálogo mínimo | ABERTA | Nutricionista responsável | Golden cases, fontes/versionamento e aprovação documentada |
@@ -45,7 +43,9 @@ Nunca inferir aprovação a partir de um comentário, conversa informal, escolha
 | DEC-11 | Canal de entrega e compartilhamento | ABERTA | Produto + responsável clínico + privacidade | Fluxo app/PWA, link privado, PDF, revogação e teste de acesso |
 | DEC-12 | Licença do repositório e política de contribuição | ABERTA | Titular do projeto | Objetivo de publicação, direitos de contribuições e dependências |
 
-Nenhum dado real deve ser carregado enquanto DEC-02 a DEC-09 e DEC-11 não tiverem uma solução aplicável aprovada e testada. A decisão sobre fonte específica também é bloqueadora para aquela fonte.
+**Evidência complementar para DEC-04:** usar docs/54 como triagem das fontes. Em particular, manter TBCA bloqueada para cópia/embutimento comercial até esclarecimento escrito; guardar a orientação NEPA/UNICAMP para TACO; confirmar dataType/versão na FDC; e avaliar obrigações ODbL/DBCL e licença de imagens da Open Food Facts. A matriz é documental e não substitui avaliação jurídica.
+
+Nenhum dado real deve ser carregado enquanto DEC-02 a DEC-11 não tiverem uma solução aplicável aprovada e testada. A decisão sobre fonte específica também é bloqueadora para aquela fonte.
 
 ## 3. Decisões técnicas para a revisão independente
 

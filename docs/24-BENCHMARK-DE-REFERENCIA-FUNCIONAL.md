@@ -112,7 +112,7 @@ Aprendizado: aderência ao mercado brasileiro, fluxo de consultório, agenda e c
 | Substituições | Tabelas/equivalentes | Regras por refeição, aprovação e histórico |
 | Entrega | PDF, link e portal | App, e-mail seguro e PDFs por perfil |
 | Relatórios | Evolução, macros/micros | Técnico e paciente, separados |
-| Operação | agenda, pagamentos e staff | começar pelo que pai usa; modularizar futuro |
+| Operação | agenda, pagamentos e staff | começar pelo que o nutricionista responsável usa; modularizar futuro |
 | IA | assistência/generação em alguns produtos | só apoio supervisionado e opt-in futuro |
 
 ## 8. O que não copiar

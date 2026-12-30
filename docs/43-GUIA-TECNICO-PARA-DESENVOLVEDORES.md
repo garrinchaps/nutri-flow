@@ -258,7 +258,7 @@ src/
 ## Segurança
 
 - Ver docs/09 e docs/35 integralmente
-- RLS em todas as tabelas expostas
+- Isolamento de acesso aplicado no servidor e provado por testes negativos; RLS obrigatória em todas as tabelas expostas se a tecnologia escolhida a utilizar
 - Autorização server-side em ações sensíveis
 - Nunca expor chave privilegiada no cliente
 - Segredos em secret manager, nunca no Git
@@ -315,7 +315,7 @@ Uma mudança arquitetural é aceitável quando:
 - Mudança clínica nunca é publicada sem revisão profissional
 - Substituição automática somente quando previamente liberada
 - Todo nutriente tem unidade, fonte, versão, status e regra de cálculo
-- RLS obrigatório em todas as tabelas expostas
+- Isolamento de acesso aplicado no servidor e provado por testes negativos; RLS obrigatória em todas as tabelas expostas se a tecnologia escolhida a utilizar
 - Segredos nunca no repositório
 - Autorização server-side em ações sensíveis
 

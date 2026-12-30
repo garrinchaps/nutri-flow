@@ -53,7 +53,7 @@ Não usar blog comercial como autoridade para regra clínica. Descrição de mar
 
 ## Ética profissional e incidentes — atualização 29/12/2026
 
-- Resolução CFN nº 856, de 25/04/2026, Código de Ética e Conduta da(o) Nutricionista, publicada no DOU em 28/04/2026: https://www.in.gov.br/en/web/dou/-/resolucao-cfn-n-856-de-25-de-abril-de-2026-702049681
+- Resolução CFN nº 856, de 25/04/2026, Código de Ética e Conduta da(o) Nutricionista, publicada no DOU em 28/04/2026: https://www.in.gov.br/en/web/dou/-/resolucao-cfn-n-856-de-25-de-abril-de-2026-702049681 — **vigência a confirmar:** há indicação em fonte secundária de prorrogação para 23/01/2027 (https://www.legisweb.com.br/legislacao/?id=498532); ver docs/33.
   - Arts. 22–24: consentimento informado, sigilo/privacidade/segurança e identificação profissional.
   - Arts. 34–37: tecnologia e IA como apoio, validação crítica pelo nutricionista, proteção/minimização de dados e transparência quanto ao uso de automação.
   - Art. 45: Telenutrição, sujeita às normas específicas aplicáveis.
